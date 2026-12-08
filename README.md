@@ -2,6 +2,8 @@
 
 **Paper:** L. Lui and A. K.-W. Chung, *Environmental Études: Quasinormal modes of rotating black holes in astrophysical dark-matter halos*, [arXiv:2612.10179](https://arxiv.org/abs/2612.10179).
 
+> **If you use this code or data, please cite this paper:** [arXiv:2612.10179](https://arxiv.org/abs/2612.10179). A BibTeX entry is given under [Citation](#citation).
+
 Gravitational quasinormal modes (QNMs) of spinning black holes inside dark-matter halos, computed with the spectral METRICS method on fully nonlinear numerical backgrounds. The backgrounds are Fernandes & Cardoso's (2025) rotating black holes in an Einstein-cluster halo (an anisotropic fluid with zero radial pressure), generated with their Julia solver. The halo's matter responds to the perturbation through a Lagrangian-displacement fluid closure, which keeps the perturbation equations consistent with the Bianchi identities. Each mode is compared with the *redshifted local Kerr* mode built from the horizon data, which separates the large but mass-degenerate redshift from the halo's genuine imprint.
 
 ## Layout
@@ -91,7 +93,7 @@ Expected wall time: about 12 h for the ladders and about 6 h more for METRICS. T
 
 ## Citation
 
-If you use this code or data, please cite
+If you use this code or data, please cite [arXiv:2612.10179](https://arxiv.org/abs/2612.10179):
 
 ```bibtex
 @article{Lui_Chung_2026,
