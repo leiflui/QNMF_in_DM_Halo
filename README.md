@@ -1,6 +1,6 @@
 # Quasinormal modes of rotating black holes in dark-matter halos
 
-**Paper:** L. Lui and A. K.-W. Chung, *Environmental Études: Quasinormal modes of rotating black holes in astrophysical dark-matter halos*, [arXiv:2612.10179](https://arxiv.org/abs/2612.10179).
+**Paper:** L. Lui and A. K.-W. Chung, *Quasinormal modes of rotating black holes in astrophysical dark-matter halos*, [arXiv:2612.10179](https://arxiv.org/abs/2612.10179).
 
 > **If you use this code or data, please cite this paper:** [arXiv:2612.10179](https://arxiv.org/abs/2612.10179). A BibTeX entry is given under [Citation](#citation).
 
