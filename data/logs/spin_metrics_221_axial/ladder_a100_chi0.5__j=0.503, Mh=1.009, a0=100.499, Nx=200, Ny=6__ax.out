@@ -1,0 +1,5 @@
+SHIFT=auto CAP=1 ISO=0 NOISETOL=None KSERIES=0 FLUID=1 fluid mask: eta=1e-14 rfar=20
+j=0.503, Mh=1.009, a0=100.499, Nx=200, Ny=6 n=1 lead=5 wE=0.003 Nchi=8 beta=6.0 rm=25.0 pw=2 chi_loc=0.49298 rp=2.8793 M=2.0089 wref=0.43673767-0.25553720j exact=None
+  theta=0.9 N_z=48: rem=+2.0242e-05+6.4393e-05i its=4 |f|=1.1e-08 Einstein 7.9e-09 Euler 7.3e-09 t=286s
+  theta=0.9 N_z=56: rem=+2.0574e-05+6.5080e-05i its=3 |f|=9.5e-09 Einstein 7.4e-09 Euler 6.0e-09 t=303s
+finished

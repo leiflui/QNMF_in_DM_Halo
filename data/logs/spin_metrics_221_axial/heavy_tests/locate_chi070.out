@@ -1,0 +1,22 @@
+j=0.697, Mh=11.579, a0=115.156, Nx=260, Ny=6 locate N_z=48 N_chi=10: chi_loc 0.5738, w_ref 0.38692273-0.21028000j, rem0 2.6000e-04+4.9900e-04j; operator (7546, 4851) built in 170s
+  Newton: rem 2.06920e-01-1.38495e-01j after 10 steps; |f| history 6.3e-01 3.6e-07 6.6e-03 1.6e-03 1.9e-03 4.6e-04 1.1e-03 2.5e-04 2.8e-03 9.7e-06
+  by equation block: 0:4.2e-05 1:2.9e-03 2:2.6e-04 3:5.7e-05 4:3.8e-05 5:4.8e-04 6:4.8e-05 7:2.7e-05 8:6.0e-05 9:1.0e-04 10:1.2e-09 11:4.3e-08 12:5.9e-09 13:8.8e-09
+  radial nodes holding the most residual (share, r, Einstein, conservation):
+    node   0  88.2%  r = 148259.424+186815.739i  2.8e-03  1.3e-13
+    node   1   4.8%  r =  16494.335+20770.870i  6.5e-04  3.9e-13
+    node  32   0.5%  r =     19.734   +2.007i  2.0e-04  1.4e-10
+    node  31   0.5%  r =     21.068   +3.029i  2.0e-04  1.8e-10
+    node  33   0.4%  r =     18.582   +1.310i  1.9e-04  1.9e-10
+    node  30   0.4%  r =     22.582   +4.471i  1.9e-04  1.5e-10
+    node  16   0.3%  r =    116.416 +130.535i  1.8e-04  6.8e-11
+    node  15   0.3%  r =    137.299 +157.113i  1.7e-04  6.5e-11
+  h1: largest |c| 1.8e-03; last three orders / largest: 2.2e-03 9.6e-04 2.2e-04
+  h2: largest |c| 1.1e-03; last three orders / largest: 3.4e-03 1.5e-03 3.4e-04
+  h3: largest |c| 1.1e-03; last three orders / largest: 3.4e-03 1.4e-03 3.6e-04
+  h4: largest |c| 2.7e-03; last three orders / largest: 2.4e-03 1.1e-03 2.5e-04
+  h5: largest |c| 1.4e+00; last three orders / largest: 8.7e-06 3.8e-06 9.6e-07
+  h6: largest |c| 1.3e+00; last three orders / largest: 9.5e-06 4.1e-06 1.0e-06
+  h7: largest |c| 9.7e+02; last three orders / largest: 6.3e-04 2.1e-04 6.0e-05
+  h8: largest |c| 3.1e-01; last three orders / largest: 6.8e-01 3.5e-01 2.8e-01
+  h9: largest |c| 4.8e+00; last three orders / largest: 7.7e-02 3.2e-02 3.3e-02
+finished

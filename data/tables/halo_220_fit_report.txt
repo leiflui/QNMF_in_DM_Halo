@@ -1,0 +1,73 @@
+ln L_M + 2 C with 4 terms: |error| max 3.56e-03, |error|/eps max 2.668, rms 0.731
+ln L_M + 2 C with 6 terms: |error| max 1.37e-03, |error|/eps max 1.515, rms 0.400
+ln L_M + 2 C with 7 terms: |error| max 1.36e-03, |error|/eps max 1.018, rms 0.239
+ln L_M + 2 C with 8 terms: |error| max 1.38e-03, |error|/eps max 1.037, rms 0.234
+ln L_M + 2 C with 9 terms: |error| max 3.28e-04, |error|/eps max 0.545, rms 0.176
+ln L_M + 2 C with 10 terms: |error| max 1.67e-04, |error|/eps max 0.432, rms 0.128
+ln L_M + 2 C with 11 terms: |error| max 6.53e-05, |error|/eps max 0.303, rms 0.090
+chosen ('C2', 'C2t2', 'e', 'et2', 'eL', 'eLt2', 'C3t2', 'et4', 'eCt2', 'C2t4'); ln(L_chi/L_M) with 4 terms: |error| max 5.13e-05, |error|/eps max 0.046
+  leave-one-spin-out, |error|/eps max: chi = 0.2: 0.097, chi = 0.3: 0.040, chi = 0.5: 0.236, chi = 0.6: 0.278, chi = 0.7: 0.239
+  blind at chi = 0.3, 0.5, 8 backgrounds: |error| max 7.57e-05, |error|/eps max 0.240
+  a0 = 300 backgrounds with solver error < 1e-6 (not fitted), 5: |error| max 1.05e-04, |error|/eps max 0.53
+30 exact axial-led anchors at chi_BH = 0 (C = 0.005-0.1, a0 = 60-200 M_BH)
+G form (1, -1, -1): reduced chi^2 axial 37.25, polar 1.89; worst held-out 24.8%
+G form (1, -1, 0): reduced chi^2 axial 34.30, polar 1.73; worst held-out 26.6%
+G form (1, 0, -1): reduced chi^2 axial 35.12, polar 1.92; worst held-out 25.6%
+G form (2, -1, -1): reduced chi^2 axial 10.98, polar 0.68; worst held-out 10.7%
+G form (1, -1, 1): reduced chi^2 axial 31.65, polar 1.65; worst held-out 34.9%
+G form (1, 0, 0): reduced chi^2 axial 32.00, polar 1.70; worst held-out 28.0%
+G form (1, 1, -1): reduced chi^2 axial 32.04, polar 1.68; worst held-out 30.0%
+G form (2, -1, 0): reduced chi^2 axial 6.68, polar 0.56; worst held-out 7.0%
+G form (2, 0, -1): reduced chi^2 axial 8.43, polar 0.66; worst held-out 13.6%
+G form (3, -1, -1): reduced chi^2 axial 10.54, polar 0.59; worst held-out 8.6%
+G form (1, 0, 1): reduced chi^2 axial 29.28, polar 1.63; worst held-out 39.0%
+G form (1, 1, 0): reduced chi^2 axial 29.16, polar 1.51; worst held-out 33.0%
+G form (1, 2, -1): reduced chi^2 axial 18.13, polar 1.11; worst held-out 25.7%
+G form (2, -1, 1): reduced chi^2 axial 6.42, polar 0.55; worst held-out 18.2%
+G form (2, 0, 0): reduced chi^2 axial 3.93, polar 0.49; worst held-out 10.1%
+G form (2, 1, -1): reduced chi^2 axial 5.40, polar 0.32; worst held-out 5.9%
+G form (3, -1, 0): reduced chi^2 axial 6.30, polar 0.51; worst held-out 5.7%
+G form (3, 0, -1): reduced chi^2 axial 7.74, polar 0.57; worst held-out 11.0%
+G form (1, 1, 1): reduced chi^2 axial 25.50, polar 1.43; worst held-out 54.1%
+G form (1, 2, 0): reduced chi^2 axial 14.71, polar 1.00; worst held-out 28.5%
+G form (2, 0, 1): reduced chi^2 axial 3.51, polar 0.48; worst held-out 29.9%
+G form (2, 1, 0): reduced chi^2 axial 1.14, polar 0.23; worst held-out 4.7%
+G form (2, 2, -1): reduced chi^2 axial 5.12, polar 0.26; worst held-out 5.6%
+G form (3, -1, 1): reduced chi^2 axial 6.00, polar 0.50; worst held-out 21.3%
+G form (3, 0, 0): reduced chi^2 axial 3.30, polar 0.44; worst held-out 10.3%
+G form (3, 1, -1): reduced chi^2 axial 5.06, polar 0.20; worst held-out 5.4%
+G form (1, 2, 1): reduced chi^2 axial 12.65, polar 0.88; worst held-out 37.3%
+G form (2, 1, 1): reduced chi^2 axial 0.81, polar 0.20; worst held-out 31.1%
+G form (2, 2, 0): reduced chi^2 axial 0.78, polar 0.15; worst held-out 3.8%
+G form (3, 0, 1): reduced chi^2 axial 2.90, polar 0.44; worst held-out 35.7%
+G form (3, 1, 0): reduced chi^2 axial 0.82, polar 0.15; worst held-out 5.6%
+G form (3, 2, -1): reduced chi^2 axial 4.78, polar 0.14; worst held-out 4.3%
+G form (2, 2, 1): reduced chi^2 axial 0.52, polar 0.15; worst held-out 34.1%
+G form (3, 1, 1): reduced chi^2 axial 0.42, polar 0.14; worst held-out 29.5%
+G form (3, 2, 0): reduced chi^2 axial 0.45, polar 0.09; worst held-out 3.0%
+G form (3, 2, 1): reduced chi^2 axial 0.15, polar 0.09; worst held-out 52.9%
+chosen form (3, 2, 0) (worst held-out 3.0%)
+G axial: 30 points, spins [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]; error max 1.7%, rms 0.8%; reduced chi^2 0.45; leave-one-spin-out max 1.5%, rms 0.7%
+  ladder_undep_chi0.40 left out: max 1.4%
+  ladder_undep_chi0.80 left out: max 2.5%
+  BLIND at chi = 0.3, 0.5, 6 points: max 1.3%, rms 0.7%
+  exact anchors at chi = 0: value max 0.35%, slope max 7.2%; fitted without them: value max 1.74%, slope max 13.7%
+  G(t=0, C=0, a0=100) = 0.785+0.551j, static axial value 0.784+0.549j, 0.2% away
+  chi = 0.895, C = 0.030 (not fitted): G data 0.519+0.328j, fit 0.499+0.198j, numerical error 35%
+  chi = 0.899, C = 0.010 (not fitted): G data 0.507+0.257j, fit 0.475+0.188j, numerical error 17%
+  chi = 0.910, C = 0.101 (not fitted): G data 0.583+0.215j, fit 0.550+0.209j, numerical error 0%
+  a0 = 309, chi = 0.404, C = 0.100 (not fitted): G data 0.940+0.606j, fit 0.713+0.389j, numerical error 2%
+  a0 = 303, chi = 0.406, C = 0.030 (not fitted): G data 1.083+0.598j, fit 0.718+0.374j, numerical error 9%
+  a0 = 331, chi = 0.796, C = 0.030 (not fitted): G data 12.303+3.072j, fit 0.585+0.251j, numerical error 27%
+G polar: 30 points, spins [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]; error max 2.2%, rms 0.6%; reduced chi^2 0.09; leave-one-spin-out max 0.9%, rms 0.5%
+  ladder_undep_chi0.40 left out: max 0.6%
+  ladder_undep_chi0.80 left out: max 3.0%
+  BLIND at chi = 0.3, 0.5, 6 points: max 0.6%, rms 0.4%
+  G(t=0, C=0, a0=100) = 0.953+0.729j
+  chi = 0.895, C = 0.030 (not fitted): G data 2.145+1.132j, fit 0.608+0.387j, numerical error 144%
+  chi = 0.899, C = 0.010 (not fitted): G data 2.076+1.210j, fit 0.581+0.394j, numerical error 50%
+  chi = 0.910, C = 0.101 (not fitted): G data 0.884-0.127j, fit 0.657+0.343j, numerical error 14%
+  a0 = 309, chi = 0.404, C = 0.100 (not fitted): G data -0.916-18.071j, fit 0.871+0.529j, numerical error 6%
+  a0 = 303, chi = 0.406, C = 0.030 (not fitted): G data 3.231+0.417j, fit 0.883+0.526j, numerical error 28%
+whole formula axial: |omega_fit/omega - 1| max 2.50e-04, median 4.22e-05 over 33 points, chi_BH = 0.1-0.9
+whole formula polar: |omega_fit/omega - 1| max 5.19e-04, median 4.20e-05 over 33 points, chi_BH = 0.1-0.9

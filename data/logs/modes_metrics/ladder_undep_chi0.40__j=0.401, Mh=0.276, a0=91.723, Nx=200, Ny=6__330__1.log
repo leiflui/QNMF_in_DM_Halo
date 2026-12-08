@@ -1,0 +1,8 @@
+j=0.401, Mh=0.276, a0=91.723, Nx=200, Ny=6 | polar 330 (40,8) fluid=cap w_E=0.03: w/w_Kloc - 1 = +2.3580e-05+8.0095e-06j  |f| Einstein 2.9e-08 Euler 1.2e-05  Euler residual peaks at r/r+ = 1 1.003 1.009
+  (40,8) polar 330 fluid [cap w_E=0.03]: w = 0.6991049369-0.0897091926j  w/w_Kloc - 1 = +2.3580e-05+8.0095e-06j  its=4 |f|=3.5e-07
+j=0.401, Mh=0.276, a0=91.723, Nx=200, Ny=6 | polar 330 (40,8) fluid=cap w_E=0.01: w/w_Kloc - 1 = +2.3567e-05+8.0350e-06j  |f| Einstein 2.7e-08 Euler 1.2e-05  Euler residual peaks at r/r+ = 1 1.003 1.009
+  (40,8) polar 330 fluid [cap w_E=0.01]: w = 0.6991049307-0.0897091737j  w/w_Kloc - 1 = +2.3567e-05+8.0350e-06j  its=2 |f|=1.2e-07
+j=0.401, Mh=0.276, a0=91.723, Nx=200, Ny=6 | polar 330 (48,8) fluid=cap w_E=0.03: w/w_Kloc - 1 = +2.3520e-05+8.0384e-06j  |f| Einstein 2.4e-08 Euler 8.9e-06  Euler residual peaks at r/r+ = 1.002 1 1.006
+  (48,8) polar 330 fluid [cap w_E=0.03]: w = 0.6991048982-0.0897091671j  w/w_Kloc - 1 = +2.3520e-05+8.0384e-06j  its=4 |f|=2.7e-07
+j=0.401, Mh=0.276, a0=91.723, Nx=200, Ny=6 | polar 330 (48,8) fluid=cap w_E=0.01: w/w_Kloc - 1 = +2.3552e-05+8.0149e-06j  |f| Einstein 2.2e-08 Euler 8.9e-06  Euler residual peaks at r/r+ = 1.002 1 1.006
+  (48,8) polar 330 fluid [cap w_E=0.01]: w = 0.6991049180-0.0897091863j  w/w_Kloc - 1 = +2.3552e-05+8.0149e-06j  its=2 |f|=9.2e-08

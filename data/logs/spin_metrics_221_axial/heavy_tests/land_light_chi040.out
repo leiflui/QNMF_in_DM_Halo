@@ -1,0 +1,9 @@
+j=0.401, Mh=1.006, a0=100.329, Nx=200, Ny=6 landscape N_z=48 N_chi=8: chi_loc 0.3937, w_ref 0.41127546-0.25988093j, rem0 1.4500e-05+6.9120e-05j; operator (6174, 3969) built in 66s
+  d = 0.0: residual 7.5336e-09
+  d = 0.001: residual 1.7186e-07
+  d = -0.001: residual 1.7179e-07
+  d = 0.001j: residual 1.7529e-07
+  d = (-0-0.001j): residual 1.6849e-07
+  d = 0.01: residual 1.3383e-06
+  d = 0.01j: residual 1.5103e-06
+finished

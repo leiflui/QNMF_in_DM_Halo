@@ -1,0 +1,2 @@
+j=0.401, Mh=9.491, a0=94.698, Nx=260, Ny=8 | polar (32,8) peel=axis fluid=causal:1 eta=1e-06: w/w_Kloc - 1 = +5.7306e-04+3.2464e-04j  |f|=1.2e-05  chi_loc=0.332085
+j=0.401, Mh=9.491, a0=94.698, Nx=260, Ny=8 | polar (40,8) peel=axis fluid=causal:1 eta=1e-06: w/w_Kloc - 1 = +6.8076e-04+4.6460e-04j  |f|=1.3e-05  chi_loc=0.332085

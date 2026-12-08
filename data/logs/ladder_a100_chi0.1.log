@@ -1,0 +1,213 @@
+WARNING: Detected access to binding `Main.SpinningBlackHoles` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.Nx` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.Ny` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.X` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.Mx` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.Y` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.My` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+
+Spinning Black Holes package loaded!
+Resolution: Nx=200, Ny=6
+fixed-spin continuation chi_BH=0.1000 a0=100.504 RCUT=0.0000 CUTPOW=6 Nx=200 Ny=6 errtol=1e-04  Mh steps [0.100504, 1.00504, 3.01511, 10.0504]  (start: Kerr)
+
+Solver initated with:
+χ=0.082645
+
+χKN = 0.082645
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     7.768487e-04              NaN
+     1     6.536788e-02     2.264017e-05
+     2     1.865709e-04     1.337335e-07
+     3     3.503759e-10     2.706235e-13
+     4     9.369885e-22     8.268255e-25
+     5     7.272311e-30     8.584464e-48
+
+Success! Solution converged!
+χBH=0.10000657134117441881399943320352687
+T/Tkerr-1 = -0.0019034364215585773410234707953366424
+A/Akerr-1 = 0.0019263391934922901533534613591228053
+
+Mhalo/MBH = 0.10003366670975347716232302262643548
+a0/MBH = 100.00498922633214217604803258573691
+
+Mkomar = 1.1000336667097534772552541728404277
+Madm = 1.1000336667097566772571353165036983
+Madm/Mkomar-1 (pi/2) = 2.9090035859675115298907060293050066e-15
+Madm/Mkomar-1 (0) = -2.0933168197441614e-15
+Th(0) / Th(π/2) - 1= 1.7655698833223940938042989809049462e-15
+  Mh=0.1005 WBC=0.082645 -> chi_BH=0.100007  dM=2.9e-15 dk=1.8e-15
+  saved j=0.100, Mh=0.100, a0=100.005, Nx=200, Ny=6
+step Mh=0.1005: converged in 7436 s; WBC=0.082645
+WARNING: Detected access to binding `Main.SpinningBlackHoles` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.Nx` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.Ny` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.X` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.Mx` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.Y` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.My` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+
+Spinning Black Holes package loaded!
+Resolution: Nx=200, Ny=6
+fixed-spin continuation chi_BH=0.1000 a0=100.504 RCUT=0.0000 CUTPOW=6 Nx=200 Ny=6 errtol=1e-04  Mh steps [1.00504, 3.01511, 10.0504]  (start: /home/user/QNMF_in_DM_Halo/data/backgrounds/ladder_a100_chi0.1/j=0.100, Mh=0.100, a0=100.005, Nx=200, Ny=6)
+
+Solver initated with:
+χ=0.024993227056954333
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     1.409217e-01              NaN
+     1     1.102425e-01     2.036643e-04
+     2     1.022719e-01     2.299936e-05
+     3     9.208866e-05     1.086159e-07
+     4     6.888064e-11     6.242979e-14
+     5     3.219862e-23     4.668064e-26
+     6     1.026047e-29     1.509231e-50
+
+Success! Solution converged!
+χBH=0.10005030069403681261577976591313776
+T/Tkerr-1 = -0.018847795718874330491820913829319863
+A/Akerr-1 = 0.019402483163381508026969004521033994
+
+Mhalo/MBH = 1.0007739846258695509068489961376534
+a0/MBH = 100.0483825415916646142656668299833
+
+Mkomar = 2.0007739846258695527892998349998989
+Madm = 2.0007739846260645343045675596479348
+Madm/Mkomar-1 (pi/2) = 9.7453044054940967753700406471211327e-14
+Madm/Mkomar-1 (0) = -7.535679104889153363073240678831588e-14
+Th(0) / Th(π/2) - 1= 2.0435963826634186961169744191414441e-14
+  Mh=1.005 WBC=0.024993 -> chi_BH=0.100050  dM=9.7e-14 dk=2.0e-14
+  saved j=0.100, Mh=1.001, a0=100.048, Nx=200, Ny=6
+step Mh=1.005: converged in 8455 s; WBC=0.024993
+
+Solver initated with:
+χ=0.006245921433025464
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     1.514647e-01              NaN
+     1     1.721186e-01     9.919610e-04
+     2     1.523245e-01     3.848402e-05
+     3     2.231569e-04     2.607372e-07
+     4     4.405443e-10     4.187323e-13
+     5     1.424449e-21     2.199927e-24
+     6     6.280072e-30     3.428471e-47
+
+Success! Solution converged!
+χBH=0.10019839176631623416179434958256447
+T/Tkerr-1 = -0.055328894170755491293584148190202877
+A/Akerr-1 = 0.059147474134719034627050707208702431
+
+Mhalo/MBH = 3.0052729445023843474688721286555267
+a0/MBH = 100.1462952215696637828182973701185
+
+Mkomar = 4.0052729445023843735718485556975352
+Madm = 4.0052729445038528029415965314532529
+Madm/Mkomar-1 (pi/2) = 3.6662404537586728929229643420924987e-13
+Madm/Mkomar-1 (0) = -2.8624767226582143392189229825410345e-13
+Th(0) / Th(π/2) - 1= 7.957214292610864344030531646232895e-14
+  Mh=3.015 WBC=0.006246 -> chi_BH=0.100198  dM=3.7e-13 dk=8.0e-14
+  saved j=0.100, Mh=3.005, a0=100.146, Nx=200, Ny=6
+step Mh=3.015: converged in 9109 s; WBC=0.006246
+
+Solver initated with:
+χ=0.0008254408993120106
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     1.751576e-01              NaN
+     1     4.675808e-01     9.304353e-03
+     2     3.847163e-01     2.734219e-04
+     3     2.091877e-03     2.510039e-06
+     4     5.368017e-08     5.990419e-11
+     5     2.819655e-17     5.192126e-20
+     6     5.831138e-30     2.213962e-38
+     7     5.637582e-30     1.608591e-54
+
+Success! Solution converged!
+χBH=0.10086932893164965331453442450311412
+T/Tkerr-1 = -0.17126624048319620268712653362917238
+A/Akerr-1 = 0.20860202640075840903012300200406177
+
+Mhalo/MBH = 10.054435599249174619201589087579759
+a0/MBH = 100.5115876009825402902005243227365
+
+Mkomar = 11.054435599249175129485852104871183
+Madm = 11.054435599258117128910693613859166
+Madm/Mkomar-1 (pi/2) = 8.089060128450932167310992358053713e-13
+Madm/Mkomar-1 (0) = -6.3896265581885025365105127772569013e-13
+Th(0) / Th(π/2) - 1= 5.0288728454979742613054019189843643e-13
+  Mh=10.05 WBC=0.000825 -> chi_BH=0.100869  dM=8.1e-13 dk=5.0e-13
+  saved j=0.101, Mh=10.054, a0=100.512, Nx=200, Ny=6
+step Mh=10.05: converged in 10560 s; WBC=0.000825

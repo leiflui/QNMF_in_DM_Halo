@@ -1,0 +1,22 @@
+ladder_a100_chi0.1: 1 saved, remaining input M_h = [1.005, 3.0151, 10.0504]  restart from j=0.100, Mh=0.100, a0=100.005, Nx=200, Ny=6, WBC0 = 0.08264500, MH0 = 0.100504
+ladder_a100_chi0.2: 1 saved, remaining input M_h = [1.0206, 3.0619, 10.2062]  restart from j=0.200, Mh=0.100, a0=100.010, Nx=200, Ny=6, WBC0 = 0.16528900, MH0 = 0.102062
+ladder_a100_chi0.4: 1 saved, remaining input M_h = [1.0911, 3.2733, 10.9109]  restart from j=0.400, Mh=0.100, a0=100.030, Nx=200, Ny=6, WBC0 = 0.33057900, MH0 = 0.109109
+ladder_a100_chi0.6: 1 saved, remaining input M_h = [1.25, 3.75, 12.5]  restart from j=0.601, Mh=0.101, a0=100.049, Nx=200, Ny=6, WBC0 = 0.49586800, MH0 = 0.125
+ladder_a100_chi0.8: 3 saved, remaining input M_h = [16.6667]  restart from j=0.798, Mh=3.341, a0=110.298, Nx=200, Ny=6, WBC0 = 0.04233317, MH0 = 5
+ladder_a100_chi0.9: 3 saved, remaining input M_h = [22.9416]  restart from j=0.895, Mh=3.778, a0=124.487, Nx=200, Ny=6, WBC0 = 0.03919060, MH0 = 6.88247
+ladder_a300_chi0.8: 0 saved, remaining input M_h = [0.5, 5.0, 15.0, 50.0]
+10-30 04:51 ladder_a100_chi0.1 start, input M_h 1.00504,3.01511,10.0504 (restart)
+10-30 04:51 ladder_a100_chi0.2 start, input M_h 1.02062,3.06186,10.2062 (restart)
+10-30 04:51 ladder_a100_chi0.4 start, input M_h 1.09109,3.27327,10.9109 (restart)
+10-30 04:51 ladder_a100_chi0.6 start, input M_h 1.25,3.75,12.5 (restart)
+10-30 12:41 ladder_a100_chi0.1 exit 0
+10-30 12:41 ladder_a100_chi0.8 start, input M_h 16.6667 (restart)
+10-30 13:31 ladder_a100_chi0.2 exit 0
+10-30 13:31 ladder_a100_chi0.9 start, input M_h 22.9416 (restart)
+10-30 16:03 ladder_a100_chi0.4 exit 0
+10-30 16:03 ladder_a300_chi0.8 start, input M_h 0.5,5,15,50
+10-30 20:10 ladder_a100_chi0.6 exit 0
+10-30 22:59 ladder_a100_chi0.8 exit 0
+10-31 00:55 ladder_a100_chi0.9 exit 0
+11-02 00:21 ladder_a300_chi0.8 exit -15
+11-02 00:22 all ladders done

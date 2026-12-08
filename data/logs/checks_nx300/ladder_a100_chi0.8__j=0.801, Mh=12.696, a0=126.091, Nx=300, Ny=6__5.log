@@ -1,0 +1,4 @@
+j=0.801, Mh=12.696, a0=126.091, Nx=300, Ny=6 | axial (48,10) fluid=cap w_E=0.01: w/w_Kloc - 1 = +4.9262e-04+2.0530e-04j  |f| Einstein 1.0e-08 Euler 4.7e-07  Euler residual peaks at r/r+ = 1.013 1.013 1.013
+  (48,10) axial fluid [cap w_E=0.01]: w = 0.4224801194-0.0673841513j  w/w_Kloc - 1 = +4.9262e-04+2.0530e-04j  its=5 |f|=1.1e-08
+j=0.801, Mh=12.696, a0=126.091, Nx=300, Ny=6 | axial (56,10) fluid=cap w_E=0.01: w/w_Kloc - 1 = +4.9277e-04+2.0458e-04j  |f| Einstein 1.0e-08 Euler 4.3e-07  Euler residual peaks at r/r+ = 1.009 1.009 1.009
+  (56,10) axial fluid [cap w_E=0.01]: w = 0.4224801331-0.0673844666j  w/w_Kloc - 1 = +4.9277e-04+2.0458e-04j  its=5 |f|=1.1e-08

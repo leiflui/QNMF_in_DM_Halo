@@ -1,0 +1,608 @@
+WARNING: Detected access to binding `Main.SpinningBlackHoles` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.Nx` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.Ny` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.X` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.Mx` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.Y` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+WARNING: Detected access to binding `SpinningBlackHoles.My` in a world prior to its definition world.
+  Julia 1.12 has introduced more strict world age semantics for global bindings.
+  !!! This code may malfunction under Revise.
+  !!! This code will error in future versions of Julia.
+Hint: Add an appropriate `invokelatest` around the access to this binding.
+To make this warning an error, and hence obtain a stack trace, use `julia --depwarn=error`.
+
+Spinning Black Holes package loaded!
+Resolution: Nx=200, Ny=6
+fixed-spin continuation chi_BH=0.8000 a0=500.000 RCUT=0.0000 CUTPOW=6 Nx=200 Ny=6 errtol=1e-04  Mh steps [0.5, 5.0, 15.0, 50.0]  (start: Kerr)
+
+Solver initated with:
+χ=0.473373
+
+χKN = 0.473373
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     1.502813e-04              NaN
+     1     2.077137e+01     1.208622e-01
+     2     4.575360e+00     5.821348e-03
+     3     3.538225e-01     2.429974e-04
+     4     7.944437e-03     3.025512e-05
+     5     5.388123e-06     6.106552e-08
+     6     3.675733e-12     4.419313e-14
+     7     1.342043e-24     1.374131e-26
+     8     1.285366e-28     1.459864e-51
+
+Success! Solution converged!
+χBH=0.80155649947274919259073661663981268
+T/Tkerr-1 = 0.00023218093240991101212922952130436297
+A/Akerr-1 = 0.00341346548777659930148149043120547
+
+Mhalo/MBH = 0.30126374034864970316097329849294486
+a0/MBH = 300.05547061467779255298335226512078
+
+Mkomar = 1.3012637403658015901424586585045802
+Madm = 1.3012637739191203399088563032645639
+Madm/Mkomar-1 (pi/2) = 2.5785179213811135693552478030489e-08
+Madm/Mkomar-1 (0) = -7.3870596115834364338452047266059357e-09
+Th(0) / Th(π/2) - 1= -6.8528778877689179828773101668903476e-07
+  Mh=0.5 WBC=0.473373 -> chi_BH=0.801556  dM=2.6e-08 dk=-6.9e-07
+  saved j=0.802, Mh=0.301, a0=300.055, Nx=200, Ny=6
+step Mh=0.5: converged in 11937 s; WBC=0.473373
+
+Solver initated with:
+χ=0.049782225280882476
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     3.983310e+00              NaN
+     1     1.701245e+00     2.506396e-02
+     2     2.676996e+00     4.879751e-02
+     3     2.920914e-01     4.079569e-03
+     4     1.653106e-02     2.758038e-04
+     5     6.405650e-06     1.319083e-08
+     6     2.255855e-12     1.728479e-14
+     7     5.604886e-25     5.605719e-27
+     8     1.514736e-28     2.498044e-50
+
+Success! Solution converged!
+χBH=0.81230328817945610404955216962146226
+T/Tkerr-1 = 0.0029506041406464914886079937000718802
+A/Akerr-1 = 0.034865061487983990015982610090005739
+
+Mhalo/MBH = 3.0394473572082413233609076274842441
+a0/MBH = 302.73529020020537380919586126492313
+
+Mkomar = 4.0394473574009972181959385040333958
+Madm = 4.039450078346138806908545829919673
+Madm/Mkomar-1 (pi/2) = 6.7359341534763403071535153387635566e-07
+Madm/Mkomar-1 (0) = -1.5078220814974043602365842501115395e-07
+Th(0) / Th(π/2) - 1= 3.9277180709183441062471881982550579e-06
+  Mh=5 WBC=0.049782 -> chi_BH=0.812303  dM=6.7e-07 dk=3.9e-06
+
+Solver initated with:
+χ=0.04902821495892747
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     6.712203e-02              NaN
+     1     1.608368e-03     3.503833e-05
+     2     2.903498e-07     5.261880e-09
+     3     9.388843e-15     1.380034e-16
+     4     1.381843e-28     2.171948e-32
+     5     1.880445e-28     1.125822e-50
+
+Success! Solution converged!
+χBH=0.80880876084832141699522601018714777
+T/Tkerr-1 = 0.0023238460969561146430508805403108492
+A/Akerr-1 = 0.034569032766925984071613629545548154
+
+Mhalo/MBH = 3.0616255521743566533481880912116725
+a0/MBH = 304.96702056024461215569403630463366
+
+Mkomar = 4.0616255523656668300895345395866602
+Madm = 4.061628147765593124646043384148802
+Madm/Mkomar-1 (pi/2) = 6.3900521917459453089887392837757067e-07
+Madm/Mkomar-1 (0) = -1.5099961942179353206879075593890355e-07
+Th(0) / Th(π/2) - 1= 3.343944003981426271180411014184351e-06
+  Mh=5 WBC=0.049028 -> chi_BH=0.808809  dM=6.4e-07 dk=3.3e-06
+  saved j=0.809, Mh=3.062, a0=304.967, Nx=200, Ny=6
+step Mh=5: converged in 18768 s; WBC=0.049028
+
+Solver initated with:
+χ=0.007797121451216406
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     3.656696e+00              NaN
+     1     1.409233e+00     1.571121e-02
+     2     1.445747e+00     2.488762e-02
+     3     1.027966e-01     1.357169e-03
+     4     1.652691e-03     2.686797e-05
+     5     3.649094e-08     6.419306e-11
+     6     5.351975e-17     3.472597e-15
+     7     1.065908e-24     5.576926e-22
+     8     1.197212e-28     1.409670e-35
+     9     1.192528e-28     5.830228e-49
+
+Success! Solution converged!
+χBH=0.8337476358349997933579493830489499
+T/Tkerr-1 = 0.012221719917152843553301793504820982
+A/Akerr-1 = 0.1091996188897865041496400840136068
+
+Mhalo/MBH = 9.3407052245967620201965182775797503
+a0/MBH = 310.15436461440020792093731308715908
+
+Mkomar = 10.340705225589106959566685752020077
+Madm = 10.340728889965349338268642083681679
+Madm/Mkomar-1 (pi/2) = 2.2884683129559521262169503576357716e-06
+Madm/Mkomar-1 (0) = -5.1319120941002741619295532674694228e-07
+Th(0) / Th(π/2) - 1= 7.8489721598338400158879530515526975e-05
+  Mh=15 WBC=0.007797 -> chi_BH=0.833748  dM=2.3e-06 dk=7.8e-05
+
+Solver initated with:
+χ=0.007481517059686844
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     1.754113e-01              NaN
+     1     9.075265e-03     1.815734e-04
+     2     8.684929e-06     1.413781e-07
+     3     7.479273e-12     9.405840e-13
+     4     3.288944e-21     1.650879e-18
+     5     1.238510e-28     9.673325e-30
+     6     1.255676e-28     8.352671e-49
+
+Success! Solution converged!
+χBH=0.82464917234141537142770055831774647
+T/Tkerr-1 = 0.0072073563915890613211705962496901578
+A/Akerr-1 = 0.10674389586309362636623707630011701
+
+Mhalo/MBH = 9.4988027996243468196844103177770496
+a0/MBH = 315.45831003599449142339018370212152
+
+Mkomar = 10.498802800665044022709178784031341
+Madm = 10.498824024931090549627849147011434
+Madm/Mkomar-1 (pi/2) = 2.0215891706416728654103427299117876e-06
+Madm/Mkomar-1 (0) = -5.1397024517938712228305691502116906e-07
+Th(0) / Th(π/2) - 1= 6.3010904277230379153362697520858276e-05
+  Mh=15 WBC=0.007482 -> chi_BH=0.824649  dM=2.0e-06 dk=6.3e-05
+
+Solver initated with:
+χ=0.006626494995356409
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     4.735250e-01              NaN
+     1     8.080214e-02     1.441101e-03
+     2     6.442523e-04     9.341449e-06
+     3     3.309279e-08     3.403176e-10
+     4     3.345640e-17     2.259342e-18
+     5     1.810296e-28     1.366516e-28
+     6     1.440185e-28     5.646392e-48
+
+Success! Solution converged!
+χBH=0.79643762639088700549549817407461412
+T/Tkerr-1 = -0.0054105994497490585254626838723198188
+A/Akerr-1 = 0.10017077186161032279205249685733363
+
+Mhalo/MBH = 9.9631144377826237365799601725546973
+a0/MBH = 331.0349150725154057074948238191061
+
+Mkomar = 10.96311443892287058015845795379915
+Madm = 10.963130606075805533715761755801823
+Madm/Mkomar-1 (pi/2) = 1.4746861418826879574429092829877125e-06
+Madm/Mkomar-1 (0) = -5.1612743927922539825395389876359905e-07
+Th(0) / Th(π/2) - 1= 3.2216651315414897532318278301016159e-05
+  Mh=15 WBC=0.006626 -> chi_BH=0.796438  dM=1.5e-06 dk=3.2e-05
+  saved j=0.796, Mh=9.963, a0=331.035, Nx=200, Ny=6
+step Mh=15: converged in 29537 s; WBC=0.006626
+
+Solver initated with:
+χ=0.0006805122317275759
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     3.260723e+00              NaN
+     1     2.378987e+00     2.879353e-02
+     2     4.375987e+00     5.334772e-02
+     3     5.460967e-01     4.872042e-03
+     4     2.867206e-02     3.955291e-04
+     5     1.915917e-05     1.976768e-07
+     6     1.797728e-10     4.479612e-11
+     7     3.347025e-15     1.196740e-14
+     8     5.140100e-22     2.213725e-21
+     9     9.917153e-29     8.879248e-35
+    10     1.045734e-28     7.853225e-47
+
+Success! Solution converged!
+χBH=0.87752330469885877291570514689447719
+T/Tkerr-1 = 0.036139329961088511332352274033241653
+A/Akerr-1 = 0.39761926691384018762400979279091714
+
+Mhalo/MBH = 34.909665636838358345982006133548679
+a0/MBH = 348.01063995514882936408798296214076
+
+Mkomar = 35.90966566162486475544605465565747
+Madm = 35.909860133323095232040529616118998
+Madm/Mkomar-1 (pi/2) = 5.4155808651345991951776695341951732e-06
+Madm/Mkomar-1 (0) = -1.7328976654998250391831529277744805e-06
+Th(0) / Th(π/2) - 1= 0.00054251119925313688455282047925595012
+  Mh=50 WBC=0.000681 -> chi_BH=0.877523  dM=5.4e-06 dk=5.4e-04
+  rejected: error estimates above 1e-04 (spurious branch)
+step Mh=50 failed (14745 s); inserting Mh=27.39
+
+Solver initated with:
+χ=0.0021627106656387715
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     2.447899e+00              NaN
+     1     6.105812e-01     4.757013e-03
+     2     3.798127e-01     5.262414e-03
+     3     7.497020e-03     7.894591e-05
+     4     4.271199e-06     5.087759e-08
+     5     6.018632e-13     7.597073e-15
+     6     2.732121e-26     6.711679e-28
+     7     1.238512e-28     9.349817e-49
+
+Success! Solution converged!
+χBH=0.824724347091931822701965984777899
+T/Tkerr-1 = -0.0018861654398828984302647226371279463
+A/Akerr-1 = 0.19341851357172937527323590636017592
+
+Mhalo/MBH = 18.527884456787040827770877106170475
+a0/MBH = 337.1973083785409971744102366784797
+
+Mkomar = 19.527884461647491216932398316005916
+Madm = 19.527939800593211614780069146459433
+Madm/Mkomar-1 (pi/2) = 2.8338423360237925799393051609796724e-06
+Madm/Mkomar-1 (0) = -9.5932524407411779817936087068341838e-07
+Th(0) / Th(π/2) - 1= 0.00013695768364499763366636484807249184
+  Mh=27.39 WBC=0.002163 -> chi_BH=0.824724  dM=2.8e-06 dk=1.4e-04
+  rejected: error estimates above 1e-04 (spurious branch)
+step Mh=27.39 failed (10451 s); inserting Mh=20.27
+
+Solver initated with:
+χ=0.0038078982832876512
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     1.545693e+00              NaN
+     1     2.027785e-01     5.649520e-04
+     2     3.029673e-02     4.656421e-04
+     3     6.053480e-05     7.158132e-07
+     4     2.636872e-10     3.137001e-12
+     5     2.412341e-21     5.868355e-20
+     6     1.435923e-28     1.306595e-32
+     7     1.057919e-28     2.689506e-49
+
+Success! Solution converged!
+χBH=0.80837562147781262388595905309988557
+T/Tkerr-1 = -0.0049814042461404729238339392573383463
+A/Akerr-1 = 0.13851670036010222381146250689961075
+
+Mhalo/MBH = 13.570147030890734937507232272505069
+a0/MBH = 333.69690966927799553613111673732826
+
+Mkomar = 14.570147033170512382555708645960245
+Madm = 14.570176853867275495798483339058772
+Madm/Mkomar-1 (pi/2) = 2.0466984097842806822461391851368809e-06
+Madm/Mkomar-1 (0) = -7.0614300363350737492049852247079177e-07
+Th(0) / Th(π/2) - 1= 6.7452376205256249911657540714809338e-05
+  Mh=20.27 WBC=0.003808 -> chi_BH=0.808376  dM=2.0e-06 dk=6.7e-05
+  saved j=0.808, Mh=13.570, a0=333.697, Nx=200, Ny=6
+step Mh=20.27: converged in 10556 s; WBC=0.003808
+
+Solver initated with:
+χ=0.002162124097276485
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     1.568786e+00              NaN
+     1     2.088079e-01     6.824131e-04
+     2     3.349834e-02     5.047223e-04
+     3     7.549325e-05     8.684620e-07
+     4     4.080968e-10     4.539765e-12
+     5     6.709955e-21     1.365395e-22
+     6     1.345601e-28     1.999983e-40
+     7     1.437844e-28     6.399772e-49
+
+Success! Solution converged!
+χBH=0.82465523123666164190520544161727186
+T/Tkerr-1 = -0.0019393375093619753486171218979246699
+A/Akerr-1 = 0.19338866038416952121448210229746019
+
+Mhalo/MBH = 18.529714769538521081810293050720776
+a0/MBH = 337.23094799352583024429058172612178
+
+Mkomar = 19.52971477440050830733616241539379
+Madm = 19.529770084026442591595979190050606
+Madm/Mkomar-1 (pi/2) = 2.8320754590222665209126501484693894e-06
+Madm/Mkomar-1 (0) = -9.5933055991038350615583972149907285e-07
+Th(0) / Th(π/2) - 1= 0.00013677317808734369212186890723315348
+  Mh=27.39 WBC=0.002162 -> chi_BH=0.824655  dM=2.8e-06 dk=1.4e-04
+  rejected: error estimates above 1e-04 (spurious branch)
+step Mh=27.39 failed (10374 s); inserting Mh=23.56
+
+Solver initated with:
+χ=0.0028729966248803277
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     8.911677e-01              NaN
+     1     6.082727e-02     8.704037e-05
+     2     2.489065e-03     3.932744e-05
+     3     4.494226e-07     5.465662e-09
+     4     1.412965e-14     1.668477e-14
+     5     1.253833e-24     7.387159e-22
+     6     1.528449e-28     1.735562e-36
+     7     1.520635e-28     5.821127e-49
+
+Success! Solution converged!
+χBH=0.81587615126841278814971692910097083
+T/Tkerr-1 = -0.0039610723055730142350395666766211863
+A/Akerr-1 = 0.16342918736937774233726216910225065
+
+Mhalo/MBH = 15.851732680429547361981709663047973
+a0/MBH = 335.34332620210711569792013507231868
+
+Mkomar = 16.851732683736289336398828436361873
+Madm = 16.851773263486403643514981539024701
+Madm/Mkomar-1 (pi/2) = 2.4080461561956107992423254298022475e-06
+Madm/Mkomar-1 (0) = -8.2376988373487589984245370782871328e-07
+Th(0) / Th(π/2) - 1= 9.630591018451067778230810153303694e-05
+  Mh=23.56 WBC=0.002873 -> chi_BH=0.815876  dM=2.4e-06 dk=9.6e-05
+
+Solver initated with:
+χ=0.0028170909228453704
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     7.058882e-02              NaN
+     1     2.506877e-03     3.903471e-05
+     2     4.568875e-07     5.402678e-09
+     3     1.373886e-14     5.865075e-15
+     4     2.339921e-24     1.302322e-21
+     5     1.318846e-28     7.452688e-35
+     6     1.406440e-28     4.305057e-49
+
+Success! Solution converged!
+χBH=0.81093591095307217709203533544851864
+T/Tkerr-1 = -0.0070378740923681147980996919089767774
+A/Akerr-1 = 0.16169911124911361003823919524999332
+
+Mhalo/MBH = 15.966522376350939938277526183356875
+a0/MBH = 337.79550868882585903523174428036074
+
+Mkomar = 16.966522379722488717951223851302902
+Madm = 16.966561476741618691057561538492552
+Madm/Mkomar-1 (pi/2) = 2.3043625708884128409725203255182294e-06
+Madm/Mkomar-1 (0) = -8.2413781324793327105601050748692136e-07
+Th(0) / Th(π/2) - 1= 8.7083001016029562982704803335343083e-05
+  Mh=23.56 WBC=0.002817 -> chi_BH=0.810936  dM=2.3e-06 dk=8.7e-05
+
+Solver initated with:
+χ=0.002693335854225573
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     1.561029e-01              NaN
+     1     1.335215e-02     1.987381e-04
+     2     1.252679e-05     1.412811e-07
+     3     9.526369e-12     5.950353e-12
+     4     4.610729e-20     3.502511e-17
+     5     1.504978e-28     3.378171e-27
+     6     1.638360e-28     8.258763e-48
+
+Success! Solution converged!
+χBH=0.79942408339731055122850157457052292
+T/Tkerr-1 = -0.013618336097681452092417467324210374
+A/Akerr-1 = 0.15790102651141294684944344861600832
+
+Mhalo/MBH = 16.228336966052586675199440996182228
+a0/MBH = 343.38844790576862915480419375070941
+
+Mkomar = 17.228336969556207734341195069309186
+Madm = 17.228373133351670513639929797455376
+Madm/Mkomar-1 (pi/2) = 2.0990880040646696124999942227256806e-06
+Madm/Mkomar-1 (0) = -8.2495858636090184231969361061294509e-07
+Th(0) / Th(π/2) - 1= 6.8983247148137018311410774412187175e-05
+  Mh=23.56 WBC=0.002693 -> chi_BH=0.799424  dM=2.1e-06 dk=6.9e-05
+  saved j=0.799, Mh=16.228, a0=343.388, Nx=200, Ny=6
+step Mh=23.56: converged in 27368 s; WBC=0.002693
+
+Solver initated with:
+χ=0.0020260197618068303
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     8.398795e-01              NaN
+     1     5.784479e-02     1.008819e-04
+     2     2.888993e-03     4.124080e-05
+     3     5.333397e-07     5.783295e-09
+     4     1.673501e-14     1.600288e-13
+     5     1.368993e-22     7.890978e-20
+     6     2.003506e-28     2.136747e-32
+     7     1.714509e-28     2.256521e-49
+
+Success! Solution converged!
+χBH=0.80776794250783099753502993361666229
+T/Tkerr-1 = -0.013806975153410413120644112243100977
+A/Akerr-1 = 0.18653698751171340532576246644746695
+
+Mhalo/MBH = 18.967397700635884533518762863207442
+a0/MBH = 345.27512425059839192001983537221829
+
+Mkomar = 19.967397705830256391017282441538249
+Madm = 19.967446911700368904145414609319934
+Madm/Mkomar-1 (pi/2) = 2.4643106146048047824437528563388207e-06
+Madm/Mkomar-1 (0) = -9.6057352229944093598630390692397384e-07
+Th(0) / Th(π/2) - 1= 9.8627245671525050223759578342739885e-05
+  Mh=27.39 WBC=0.002026 -> chi_BH=0.807768  dM=2.5e-06 dk=9.9e-05
+  saved j=0.808, Mh=18.967, a0=345.275, Nx=200, Ny=6
+step Mh=27.39: converged in 9900 s; WBC=0.002026
+
+Solver initated with:
+χ=0.0006363051002111709
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     2.323850e+00              NaN
+     1     5.725043e-01     6.159908e-03
+     2     5.182529e-01     6.235927e-03
+     3     1.320697e-02     1.141450e-04
+     4     1.093382e-05     1.160084e-07
+     5     3.514168e-09     6.383859e-09
+     6     8.072618e-10     2.099659e-09
+     7     6.725969e-10     1.746728e-09
+     8     1.031791e-09     2.680160e-09
+     9     5.683036e-10     1.476252e-09
+    10     1.674247e-08     4.349080e-08
+    11     4.331382e-09     1.125135e-08
+    12     1.244775e-09     3.233466e-09
+    13     5.685644e-10     1.476922e-09
+    14     1.585827e-08     4.119396e-08
+    15     4.110641e-09     1.067793e-08
+    16     1.190898e-09     3.093515e-09
+    17     5.650988e-10     1.467919e-09
+    18     4.897988e-08     1.272318e-07
+    19     1.238698e-08     3.217660e-08
+    20     3.244810e-09     8.429046e-09
+    21     9.814989e-10     2.549519e-09
+    22     5.761118e-10     1.496535e-09
+    23     6.569132e-09     1.706420e-08
+    24     1.796362e-09     4.666289e-09
+    25     6.543379e-10     1.699730e-09
+    26     1.177930e-09     3.059830e-09
+    27     5.645271e-10     1.466434e-09
+    28     7.530863e-08     1.956243e-07
+    29     1.896872e-08     4.927368e-08
+    30     4.887728e-09     1.269669e-08
+Did not converge...
+  Mh=50 WBC=0.000636: nlsolve did not converge
+step Mh=50 failed (45261 s); inserting Mh=37
+
+Solver initated with:
+χ=0.0011391607934715473
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     1.482986e+00              NaN
+     1     1.987252e-01     8.349554e-04
+     2     4.074078e-02     5.477873e-04
+     3     1.009199e-04     9.944524e-07
+     4     6.130613e-10     1.283550e-11
+     5     2.511728e-16     1.016124e-13
+     6     5.580515e-20     2.259946e-17
+     7     2.762635e-27     1.118787e-24
+     8     1.177790e-28     2.743654e-39
+     9     1.650198e-28     1.200863e-46
+
+Success! Solution converged!
+χBH=0.82888981482857106886222458931688103
+T/Tkerr-1 = -0.010927528435294530710212759489806464
+A/Akerr-1 = 0.26299579186222038693847284632165345
+
+Mhalo/MBH = 25.97465424403384438551459819784636
+a0/MBH = 349.94599624864038933936421738811686
+
+Mkomar = 26.974654255787422577857789313148014
+Madm = 26.974745736075695357644577795235462
+Madm/Mkomar-1 (pi/2) = 3.3913423840512304362817897615310612e-06
+Madm/Mkomar-1 (0) = -1.295599099093495927084666922347159e-06
+Th(0) / Th(π/2) - 1= 0.00019883720715652862534134722205547523
+  Mh=37 WBC=0.001139 -> chi_BH=0.828890  dM=3.4e-06 dk=2.0e-04
+  rejected: error estimates above 1e-04 (spurious branch)
+step Mh=37 failed (13375 s); inserting Mh=31.83
+
+[16334] signal 15: Terminated
+in expression starting at /home/user/QNMF_in_DM_Halo/codes/solver/gen_continuation_spin.jl:51
+- at ./float.jl:493 [inlined]
+isfinite at ./float.jl:711 [inlined]
+isnotfinite at /root/.julia/packages/DoubleFloats/gDFUJ/src/math/ops.jl:9 [inlined]
+mul_dbdb_db at /root/.julia/packages/DoubleFloats/gDFUJ/src/math/ops/op_dbdb_db.jl:29 [inlined]
+* at /root/.julia/packages/DoubleFloats/gDFUJ/src/math/ops/arith.jl:21
+#generic_lufact!#187 at /home/conda/feedstock_root/build_artifacts/julia_1793169988069/work/usr/share/julia/stdlib/v1.13/LinearAlgebra/src/lu.jl:262
+generic_lufact! at /home/conda/feedstock_root/build_artifacts/julia_1793169988069/work/usr/share/julia/stdlib/v1.13/LinearAlgebra/src/lu.jl:211 [inlined]
+generic_lufact! at /home/conda/feedstock_root/build_artifacts/julia_1793169988069/work/usr/share/julia/stdlib/v1.13/LinearAlgebra/src/lu.jl:211 [inlined]
+#lu!#186 at /home/conda/feedstock_root/build_artifacts/julia_1793169988069/work/usr/share/julia/stdlib/v1.13/LinearAlgebra/src/lu.jl:210 [inlined]
+lu! at /home/conda/feedstock_root/build_artifacts/julia_1793169988069/work/usr/share/julia/stdlib/v1.13/LinearAlgebra/src/lu.jl:210 [inlined]
+lu! at /home/conda/feedstock_root/build_artifacts/julia_1793169988069/work/usr/share/julia/stdlib/v1.13/LinearAlgebra/src/lu.jl:210 [inlined]
+#_lu#191 at /home/conda/feedstock_root/build_artifacts/julia_1793169988069/work/usr/share/julia/stdlib/v1.13/LinearAlgebra/src/lu.jl:405 [inlined]
+_lu at /home/conda/feedstock_root/build_artifacts/julia_1793169988069/work/usr/share/julia/stdlib/v1.13/LinearAlgebra/src/lu.jl:405 [inlined]
+#lu#188 at /home/conda/feedstock_root/build_artifacts/julia_1793169988069/work/usr/share/julia/stdlib/v1.13/LinearAlgebra/src/lu.jl:399
+lu at /home/conda/feedstock_root/build_artifacts/julia_1793169988069/work/usr/share/julia/stdlib/v1.13/LinearAlgebra/src/lu.jl:399 [inlined]
+\ at /home/conda/feedstock_root/build_artifacts/julia_1793169988069/work/usr/share/julia/stdlib/v1.13/LinearAlgebra/src/generic.jl:1241
+#nlsolve##2 at /root/.julia/packages/NLsolve/7QjYo/src/nlsolve/nlsolve.jl:11 [inlined]
+newton_ at /root/.julia/packages/NLsolve/7QjYo/src/solvers/newton.jl:94
+#newton#1 at /root/.julia/packages/NLsolve/7QjYo/src/solvers/newton.jl:146 [inlined]
+newton at /root/.julia/packages/NLsolve/7QjYo/src/solvers/newton.jl:135 [inlined]
+newton at /root/.julia/packages/NLsolve/7QjYo/src/solvers/newton.jl:135 [inlined]
+#nlsolve#11 at /root/.julia/packages/NLsolve/7QjYo/src/nlsolve/nlsolve.jl:23
+nlsolve at /root/.julia/packages/NLsolve/7QjYo/src/nlsolve/nlsolve.jl:1 [inlined]
+#nlsolve#14 at /root/.julia/packages/NLsolve/7QjYo/src/nlsolve/nlsolve.jl:52
+nlsolve at /root/.julia/packages/NLsolve/7QjYo/src/nlsolve/nlsolve.jl:40 [inlined]
+solve_system at /home/user/QNMF_in_DM_Halo/codes/solver/System.jl:548 [inlined]
+solve_system at /home/user/QNMF_in_DM_Halo/codes/solver/System.jl:548 [inlined]
+#OneSolution#2 at /home/user/QNMF_in_DM_Halo/codes/solver/Solver.jl:56
+OneSolution at /home/user/QNMF_in_DM_Halo/codes/solver/Solver.jl:3 [inlined]
+solve_once at /home/user/QNMF_in_DM_Halo/codes/solver/gen_continuation_spin.jl:46
+unknown function (ip: 0x7f34478273e2) at (unknown file)
+top-level scope at /home/user/QNMF_in_DM_Halo/codes/solver/gen_continuation_spin.jl:58
+jl_toplevel_eval_flex at /usr/local/src/conda/julia-1.13.3/src/toplevel.c:731
+jl_eval_toplevel_stmts at /usr/local/src/conda/julia-1.13.3/src/toplevel.c:585
+jl_toplevel_eval_flex at /usr/local/src/conda/julia-1.13.3/src/toplevel.c:683
+ijl_toplevel_eval at /usr/local/src/conda/julia-1.13.3/src/toplevel.c:754
+ijl_toplevel_eval_in at /usr/local/src/conda/julia-1.13.3/src/toplevel.c:799
+eval at ./boot.jl:489
+include_string at ./loading.jl:3064
+_include at ./loading.jl:3124
+include at ./Base.jl:309
+exec_options at ./client.jl:344
+_start at ./client.jl:577
+jfptr__start_56449.1 at /root/micromamba/envs/julia/lib/julia/sys.so (unknown line)
+jl_apply at /usr/local/src/conda/julia-1.13.3/src/julia.h:2319 [inlined]
+true_main at /usr/local/src/conda/julia-1.13.3/src/jlapi.c:985
+jl_repl_entrypoint at /usr/local/src/conda/julia-1.13.3/src/jlapi.c:1152
+main at julia (unknown line)
+unknown function (ip: 0x7f349662a1c9) at /lib/x86_64-linux-gnu/libc.so.6
+__libc_start_main at /lib/x86_64-linux-gnu/libc.so.6 (unknown line)
+unknown function (ip: 0x55f720af10a8) at julia
+unknown function (ip: (nil)) at (unknown file)
+Allocations: 96634427640 (Pool: 96634426255; Big: 1385); GC: 26003
+
+Solver initated with:
+χ=0.0015206287478817867
+
+Iter     f(x) inf-norm    Step 2-norm 
+------   --------------   --------------
+     0     8.451035e-01              NaN

@@ -1,0 +1,2 @@
+mode,Nx,Ny,chi_in,a0,eps,C,chi_BH,branch,Omega0,lambda0,dlnOmega_dC,dlnlambda_dC,dlnratio_dC,dlnratio_dC_raw,wall_s
+static,200,1,0.0000,100,1e-06,9.0431862083e-09,0.000000000000,pro,0.1924500897298753,0.1924500897298753,-1.3795797370e+00,-1.3795797418e+00,-4.8259452727e-09,-4.8259452727e-09,35

@@ -1,0 +1,47 @@
+10-29 00:50 ladder_a100_chi0.7__j=0.701, Mh=0.101, a0=100.042, Nx=200, Ny=6__1.log exit 0
+10-29 00:54 ladder_a100_chi0.7__j=0.707, Mh=1.018, a0=100.949, Nx=200, Ny=6__5.log exit 0
+10-29 01:14 ladder_a100_chi0.7__j=0.707, Mh=1.018, a0=100.949, Nx=200, Ny=6__1.log exit 0
+10-29 01:17 ladder_a100_chi0.7__j=0.699, Mh=3.188, a0=105.486, Nx=200, Ny=6__5.log exit 0
+10-29 01:34 ladder_a100_chi0.7__j=0.699, Mh=3.188, a0=105.486, Nx=200, Ny=6__1.log exit 0
+10-29 01:36 ladder_a100_chi0.8__j=0.802, Mh=0.101, a0=99.988, Nx=200, Ny=6__5.log exit 0
+10-29 01:52 ladder_a100_chi0.8__j=0.802, Mh=0.101, a0=99.988, Nx=200, Ny=6__1.log exit 0
+10-29 01:56 ladder_a100_chi0.8__j=0.807, Mh=1.033, a0=102.112, Nx=200, Ny=6__5.log exit 0
+10-29 02:13 ladder_a100_chi0.8__j=0.807, Mh=1.033, a0=102.112, Nx=200, Ny=6__1.log exit 0
+10-29 02:34 ladder_a100_chi0.9__j=0.902, Mh=0.102, a0=99.765, Nx=200, Ny=6__5.log exit -9
+10-29 05:55 ladder_a100_chi0.9__j=0.899, Mh=1.108, a0=109.196, Nx=200, Ny=6__5.log exit 0
+10-29 06:11 ladder_a100_chi0.9__j=0.899, Mh=1.108, a0=109.196, Nx=200, Ny=6__1.log exit 0
+10-29 06:23 ladder_undep_chi0.80__j=0.801, Mh=7.662, a0=75.768, Nx=200, Ny=6__5__wE0.003.log exit 0
+10-29 06:43 ladder_undep_chi0.80__j=0.801, Mh=7.662, a0=75.768, Nx=200, Ny=6__1__wE0.003.log exit 0
+10-29 06:43 spin METRICS all done
+10-29 08:28 ladder_a100_chi0.8__j=0.798, Mh=3.341, a0=110.298, Nx=200, Ny=6__1.log exit 0
+10-29 08:29 ladder_a100_chi0.8__j=0.798, Mh=3.341, a0=110.298, Nx=200, Ny=6__5.log exit 0
+10-29 08:45 ladder_a300_chi0.4__j=0.404, Mh=30.955, a0=309.343, Nx=200, Ny=6__5.log exit 0
+10-29 09:10 ladder_a300_chi0.4__j=0.404, Mh=30.955, a0=309.343, Nx=200, Ny=6__1.log exit 0
+10-29 09:10 spin METRICS all done
+METRICS done 2026-10-29T10:16:17Z
+11-02 04:47 ladder_a100_chi0.4__j=0.400, Mh=0.100, a0=100.030, Nx=200, Ny=6__1.log exit 0
+11-02 04:49 ladder_a100_chi0.4__j=0.400, Mh=0.100, a0=100.030, Nx=200, Ny=6__5.log exit 0
+11-02 04:59 ladder_a100_chi0.4__j=0.401, Mh=1.006, a0=100.329, Nx=200, Ny=6__5.log exit 0
+11-02 05:00 ladder_a100_chi0.4__j=0.401, Mh=1.006, a0=100.329, Nx=200, Ny=6__1.log exit 0
+11-02 05:12 ladder_a100_chi0.4__j=0.405, Mh=3.035, a0=100.925, Nx=200, Ny=6__5.log exit 0
+11-02 05:13 ladder_a100_chi0.4__j=0.405, Mh=3.035, a0=100.925, Nx=200, Ny=6__1.log exit 0
+11-02 05:25 ladder_a100_chi0.4__j=0.403, Mh=10.345, a0=103.242, Nx=200, Ny=6__5.log exit 0
+11-02 05:27 ladder_a100_chi0.4__j=0.403, Mh=10.345, a0=103.242, Nx=200, Ny=6__1.log exit 0
+11-02 05:42 ladder_a100_chi0.6__j=0.601, Mh=0.101, a0=100.049, Nx=200, Ny=6__1.log exit 0
+11-02 05:44 ladder_a100_chi0.6__j=0.601, Mh=0.101, a0=100.049, Nx=200, Ny=6__5.log exit 0
+11-02 06:03 ladder_a100_chi0.6__j=0.605, Mh=1.013, a0=100.708, Nx=200, Ny=6__5.log exit 0
+11-02 06:05 ladder_a100_chi0.6__j=0.605, Mh=1.013, a0=100.708, Nx=200, Ny=6__1.log exit 0
+11-02 06:24 ladder_a100_chi0.6__j=0.606, Mh=3.097, a0=102.669, Nx=200, Ny=6__5.log exit 0
+11-02 06:27 ladder_a100_chi0.6__j=0.606, Mh=3.097, a0=102.669, Nx=200, Ny=6__1.log exit 0
+11-02 06:51 ladder_a100_chi0.6__j=0.599, Mh=10.957, a0=109.115, Nx=200, Ny=6__5.log exit 0
+11-02 06:53 ladder_a100_chi0.6__j=0.599, Mh=10.957, a0=109.115, Nx=200, Ny=6__1.log exit 0
+11-02 07:19 ladder_a100_chi0.7__j=0.697, Mh=11.579, a0=115.156, Nx=200, Ny=6__5.log exit 0
+11-02 07:19 ladder_a100_chi0.7__j=0.697, Mh=11.579, a0=115.156, Nx=200, Ny=6__1.log exit 0
+11-02 07:48 ladder_a100_chi0.8__j=0.801, Mh=12.696, a0=126.091, Nx=200, Ny=6__5.log exit 0
+11-02 07:51 ladder_a100_chi0.8__j=0.801, Mh=12.696, a0=126.091, Nx=200, Ny=6__1.log exit 0
+11-02 08:35 ladder_a100_chi0.9__j=0.910, Mh=15.498, a0=153.811, Nx=200, Ny=6__5.log exit 0
+11-02 08:58 ladder_a100_chi0.9__j=0.910, Mh=15.498, a0=153.811, Nx=200, Ny=6__1.log exit 0
+11-02 09:05 ladder_a300_chi0.8__j=0.802, Mh=0.301, a0=300.055, Nx=200, Ny=6__5.log exit 0
+11-02 09:42 ladder_a300_chi0.8__j=0.802, Mh=0.301, a0=300.055, Nx=200, Ny=6__1.log exit 0
+11-02 09:42 ladder_a300_chi0.8__j=0.809, Mh=3.062, a0=304.967, Nx=200, Ny=6__5.log exit 0
+11-02 10:27 ladder_a300_chi0.8__j=0.796, Mh=9.963, a0=331.035, Nx=200, Ny=6__5.log exit 0

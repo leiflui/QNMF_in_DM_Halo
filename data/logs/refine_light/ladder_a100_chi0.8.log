@@ -1,0 +1,32 @@
+
+Spinning Black Holes package loaded!
+Resolution: Nx=260, Ny=6
+refine j=0.802, Mh=0.101, a0=99.988, Nx=200, Ny=6 -> Nx=260 Ny=6  (WBC=0.661157 Mh=0.166667 a0=166.667 RCUT=0.0000 CUTPOW=6) resume=false
+
+Solver initated with:
+χ=0.661157
+
+[      1 s] start n=9360 max|R|=8.498e-07
+[     62 s] Jacobian done
+[     66 s] Float64 LU done, issuccess=true
+[     67 s] F64  1  max|step|=3.853e-10  max|R|=8.662e-16  ratio=1.02e-09
+[     68 s] F64  2  max|step|=1.006e-12  max|R|=3.267e-18  ratio=3.77e-03
+[     69 s] F64  3  max|step|=5.233e-16  max|R|=1.175e-21  ratio=3.60e-04
+[     71 s] F64  4  max|step|=1.537e-18  max|R|=3.837e-24  ratio=3.26e-03
+[     72 s] F64  5  max|step|=4.119e-22  max|R|=9.598e-28  ratio=2.50e-04
+[     73 s] F64  6  max|step|=8.247e-25  max|R|=1.433e-28  ratio=1.49e-01
+
+Success! Solution converged!
+χBH=0.80173999601413312593405275181938861
+T/Tkerr-1 = 0.00023555395025673581879419101503983645
+A/Akerr-1 = 0.0034883543348282968798882177215716048
+
+Mhalo/MBH = 0.10119561815558840223964622818253855
+a0/MBH = 99.988054720704394360783074533437242
+
+Mkomar = 1.1011956181555884064837715823045475
+Madm = 1.1011956181558185306887744455373883
+Madm/Mkomar-1 (pi/2) = 2.0897668062673755038876997902610272e-13
+Madm/Mkomar-1 (0) = -1.4846035099902375268705929309464231e-15
+Th(0) / Th(π/2) - 1= -1.0850104995186637077913667817242402e-12
+done in 79 s; chi_BH=0.801740 Mhalo/M_BH=0.101196  dM=2.1e-13 dk=-1.1e-12

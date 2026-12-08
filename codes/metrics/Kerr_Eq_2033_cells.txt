@@ -1,0 +1,122 @@
+(* ==== cell 1 ==== *)
+HoldComplete[LaunchKernels[]; , Null, x = {t, r, χ, ϕ}; , Null, order = 1; , Null, 
+ $Assumptions = {M > 0, {L, Integers}, Inequality[0, LessEqual, θ, Less, Pi/2], 0 <= ϕ <= 2*Pi, r >= 0, 1 >= χ >= -1}; , Null, 
+ gdd = {{g00, g01, g02, g03}, {g10, g11, g12, g13}, {g20, g21, g22, 0}, {g30, g31, 0, g33}}; , Null, 
+ g00 = Subscript[G, 1][r, χ] + ϵ*Exp[I*ω*r]*r^(I*2*M*ω + Subscript[ρ, Infinity] + 1)*((r - rp)/r)^((-I)*(ω - m*Subscript[Ω, H])*(rp/b) - Subscript[ρ, H])*Subscript[h, 1][r]*Y[χ]*
+     Exp[I*m*ϕ - I*ω*t]; , Null, g01 = ϵ*Exp[I*ω*r]*r^(I*2*M*ω + Subscript[ρ, Infinity] + 1)*((r - rp)/r)^((-I)*(ω - m*Subscript[Ω, H])*(rp/b) - Subscript[ρ, H] - 1)*Subscript[h, 2][r]*Y[χ]*
+    Exp[I*m*ϕ - I*ω*t]; , Null, g10 = g01; , Null, 
+ g11 = -Subscript[G, 2][r, χ] + ϵ*Exp[I*ω*r]*r^(I*2*M*ω + Subscript[ρ, Infinity] + 1)*((r - rp)/r)^((-I)*(ω - m*Subscript[Ω, H])*(rp/b) - Subscript[ρ, H] - 2)*Subscript[h, 3][r]*Y[χ]*
+     Exp[I*m*ϕ - I*ω*t]; , Null, g22 = -Subscript[G, 3][r, χ] + (ϵ/(1 - χ^2))*Exp[I*ω*r]*r^(I*2*M*ω + Subscript[ρ, Infinity] + 2)*
+     ((r - rp)/r)^((-I)*(ω - m*Subscript[Ω, H])*(rp/b) - Subscript[ρ, H])*Subscript[h, 4][r]*Y[χ]*Exp[I*m*ϕ - I*ω*t]; , Null, 
+ g33 = -Subscript[G, 4][r, χ] + ϵ*(1 - χ^2)*Exp[I*ω*r]*r^(I*2*M*ω + Subscript[ρ, Infinity] + 2)*((r - rp)/r)^((-I)*(ω - m*Subscript[Ω, H])*(rp/b) - Subscript[ρ, H])*Subscript[h, 4][r]*Y[χ]*
+     Exp[I*m*ϕ - I*ω*t]; , Null, 
+ g03 = Subscript[G, 5][r, χ] - ϵ*(1 - χ^2)*D[Exp[I*ω*r]*r^(I*2*M*ω + Subscript[ρ, Infinity] + 1)*((r - rp)/r)^((-I)*(ω - m*Subscript[Ω, H])*(rp/b) - Subscript[ρ, H])*Subscript[h, 5][r]*Y[χ]*
+       Exp[I*m*ϕ - I*ω*t], χ]; , Null, 
+ g13 = (-ϵ)*(1 - χ^2)*D[Exp[I*ω*r]*r^(I*2*M*ω + Subscript[ρ, Infinity] + 1)*((r - rp)/r)^((-I)*(ω - m*Subscript[Ω, H])*(rp/b) - Subscript[ρ, H] - 1)*Subscript[h, 6][r]*Y[χ]*
+      Exp[I*m*ϕ - I*ω*t], χ]; , Null, g02 = (Plus[ϵ/(1 - χ^2)])*(I*m)*Exp[I*ω*r]*r^(I*2*M*ω + Subscript[ρ, Infinity] + 1)*
+    ((r - rp)/r)^((-I)*(ω - m*Subscript[Ω, H])*(rp/b) - Subscript[ρ, H])*Subscript[h, 5][r]*Y[χ]*Exp[I*m*ϕ - I*ω*t]; , Null, 
+ g12 = (Plus[ϵ/(1 - χ^2)])*(I*m)*Exp[I*ω*r]*r^(I*2*M*ω + Subscript[ρ, Infinity] + 1)*((r - rp)/r)^((-I)*(ω - m*Subscript[Ω, H])*(rp/b) - Subscript[ρ, H] - 1)*Subscript[h, 6][r]*Y[χ]*
+    Exp[I*m*ϕ - I*ω*t]; , Null, g30 = g03; , Null, g31 = g13; , Null, g20 = g02; , Null, g21 = g12; , Null, FirstOrder[xx_] := Normal[Series[xx, {ϵ, 0, order}]], Null, 
+ guu = FirstOrder[Inverse[gdd]]; , Null, dim = Length[gdd]; ]
+
+(* ==== cell 2 ==== *)
+HoldComplete[Christoffel = ParallelTable[Sum[(1/2)*guu[[k,α]]*(D[gdd[[α,i]], x[[j]]] + D[gdd[[α,j]], x[[i]]] - D[gdd[[j,i]], x[[α]]]), {α, 1, dim}], {k, 1, dim}, {j, 1, dim}, {i, 1, dim}]; ]
+
+(* ==== cell 3 ==== *)
+HoldComplete[Riemannuddd = ParallelTable[D[Christoffel[[a,i,k]], x[[j]]] - D[Christoffel[[a,i,j]], x[[k]]] + 
+     Sum[Christoffel[[a,β,j]]*Christoffel[[β,i,k]] - Christoffel[[a,k,β]]*Christoffel[[β,j,i]], {β, 1, dim}], {a, 1, dim}, {i, 1, dim}, {j, 1, dim}, {k, 1, dim}]; ]
+
+(* ==== cell 4 ==== *)
+HoldComplete[Riccidd = ParallelTable[Sum[Riemannuddd[[α,j,α,k]], {α, 1, dim}], {j, 1, dim}, {k, 1, dim}]; ]
+
+(* ==== cell 5 ==== *)
+HoldComplete[Ricciud = ParallelTable[Sum[guu[[j,i]]*Riccidd[[i,a]], {i, 1, dim}], {j, 1, dim}, {a, 1, dim}]; ]
+
+(* ==== cell 6 ==== *)
+HoldComplete[Eq11 = Normal[SeriesCoefficient[Series[Ricciud[[1,1]], {ϵ, 0, 1}], 1]] /. D[Derivative[2][Y][χ], χ] -> 
+      D[(2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/(1 - χ^2), χ] /. Derivative[2][Y][χ] -> (2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/
+      (1 - χ^2); , Null, Eq11 = Factor[Eq11]; , Null, Eq11 = Denominator[Eq11]*Eq11]
+
+(* ==== cell 7 ==== *)
+HoldComplete[Eq11 = Eq11/(E^(I*m*ϕ + I*r*ω)*r^(2*I*M*ω + Subscript[ρ, H] + Subscript[ρ, Infinity] + (I*rp*(ω - m*Subscript[Ω, H]))/b))]
+
+(* ==== cell 8 ==== *)
+HoldComplete[Eq12 = Normal[SeriesCoefficient[Series[Ricciud[[1,2]], {ϵ, 0, 1}], 1]] /. D[Derivative[2][Y][χ], χ] -> 
+      D[(2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/(1 - χ^2), χ] /. Derivative[2][Y][χ] -> (2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/
+      (1 - χ^2); , Null, Eq12 = Factor[Eq12]; , Null, Eq12 = Denominator[Eq12]*Eq12]
+
+(* ==== cell 9 ==== *)
+HoldComplete[Eq12 = Eq12/(E^(I*m*ϕ + I*r*ω)*r^(2*I*M*ω + Subscript[ρ, H] + Subscript[ρ, Infinity] + (I*rp*(ω - m*Subscript[Ω, H]))/b))]
+
+(* ==== cell 10 ==== *)
+HoldComplete[Eq13 = Normal[SeriesCoefficient[Series[Ricciud[[1,3]], {ϵ, 0, 1}], 1]] /. D[Derivative[2][Y][χ], χ] -> 
+      D[(2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/(1 - χ^2), χ] /. Derivative[2][Y][χ] -> (2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/
+      (1 - χ^2); , Null, Eq13 = Factor[Eq13]; , Null, Eq13 = Denominator[Eq13]*Eq13]
+
+(* ==== cell 11 ==== *)
+HoldComplete[Eq13 = Eq13/(E^(I*m*ϕ + I*r*ω)*r^(2*I*M*ω + Subscript[ρ, H] + Subscript[ρ, Infinity] + (I*rp*(ω - m*Subscript[Ω, H]))/b))]
+
+(* ==== cell 12 ==== *)
+HoldComplete[Eq14 = Normal[SeriesCoefficient[Series[Ricciud[[1,4]], {ϵ, 0, 1}], 1]] /. D[Derivative[2][Y][χ], χ] -> 
+      D[(2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/(1 - χ^2), χ] /. Derivative[2][Y][χ] -> (2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/
+      (1 - χ^2); , Null, Eq14 = Factor[Eq14]; , Null, Eq14 = Denominator[Eq14]*Eq14]
+
+(* ==== cell 13 ==== *)
+HoldComplete[Eq14 = Eq14/(E^(I*m*ϕ + I*r*ω)*r^(2*I*M*ω + Subscript[ρ, H] + Subscript[ρ, Infinity] + (I*rp*(ω - m*Subscript[Ω, H]))/b))]
+
+(* ==== cell 14 ==== *)
+HoldComplete[Eq22 = Normal[SeriesCoefficient[Series[Ricciud[[2,2]], {ϵ, 0, 1}], 1]] /. D[Derivative[2][Y][χ], χ] -> 
+      D[(2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/(1 - χ^2), χ] /. Derivative[2][Y][χ] -> (2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/
+      (1 - χ^2); , Null, Eq22 = Factor[Eq22]; Eq22 = Denominator[Eq22]*Eq22]
+
+(* ==== cell 15 ==== *)
+HoldComplete[Eq22 = Eq22/(E^(I*m*ϕ + I*r*ω)*r^(2*I*M*ω + Subscript[ρ, H] + Subscript[ρ, Infinity] + (I*rp*(ω - m*Subscript[Ω, H]))/b))]
+
+(* ==== cell 16 ==== *)
+HoldComplete[Eq23 = Normal[SeriesCoefficient[Series[Ricciud[[2,3]], {ϵ, 0, 1}], 1]] /. D[Derivative[2][Y][χ], χ] -> 
+      D[(2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/(1 - χ^2), χ] /. Derivative[2][Y][χ] -> (2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/
+      (1 - χ^2); , Null, Eq23 = Factor[Eq23]; , Null, Eq23 = Denominator[Eq23]*Eq23]
+
+(* ==== cell 17 ==== *)
+HoldComplete[Eq23 = Eq23/(E^(I*m*ϕ + I*r*ω)*r^(2*I*M*ω + Subscript[ρ, H] + Subscript[ρ, Infinity] + (I*rp*(ω - m*Subscript[Ω, H]))/b))]
+
+(* ==== cell 18 ==== *)
+HoldComplete[Eq24 = Normal[SeriesCoefficient[Series[Ricciud[[2,4]], {ϵ, 0, 1}], 1]] /. D[Derivative[2][Y][χ], χ] -> 
+      D[(2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/(1 - χ^2), χ] /. Derivative[2][Y][χ] -> (2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/
+      (1 - χ^2); , Null, Eq24 = Factor[Eq24]; , Null, Eq24 = Denominator[Eq24]*Eq24]
+
+(* ==== cell 19 ==== *)
+HoldComplete[Eq24 = Eq24/(E^(I*m*ϕ + I*r*ω)*r^(2*I*M*ω + Subscript[ρ, H] + Subscript[ρ, Infinity] + (I*rp*(ω - m*Subscript[Ω, H]))/b))]
+
+(* ==== cell 20 ==== *)
+HoldComplete[Eq33 = Normal[SeriesCoefficient[Series[Ricciud[[3,3]], {ϵ, 0, 1}], 1]] /. D[Derivative[2][Y][χ], χ] -> 
+      D[(2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/(1 - χ^2), χ] /. Derivative[2][Y][χ] -> (2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/
+      (1 - χ^2); , Null, Eq33 = Factor[Eq33]; , Null, Eq33 = Denominator[Eq33]*Eq33]
+
+(* ==== cell 21 ==== *)
+HoldComplete[Eq33 = Eq33/(E^(I*m*ϕ + I*r*ω)*r^(2*I*M*ω + Subscript[ρ, H] + Subscript[ρ, Infinity] + (I*rp*(ω - m*Subscript[Ω, H]))/b))]
+
+(* ==== cell 22 ==== *)
+HoldComplete[Eq34 = Normal[SeriesCoefficient[Series[Ricciud[[3,4]], {ϵ, 0, 1}], 1]] /. D[Derivative[2][Y][χ], χ] -> 
+      D[(2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/(1 - χ^2), χ] /. Derivative[2][Y][χ] -> (2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/
+      (1 - χ^2); , Null, Eq34 = Factor[Eq34]; , Null, Eq34 = Denominator[Eq34]*Eq34]
+
+(* ==== cell 23 ==== *)
+HoldComplete[Eq34 = Eq34/(E^(I*m*ϕ + I*r*ω)*r^(2*I*M*ω + Subscript[ρ, H] + Subscript[ρ, Infinity] + (I*rp*(ω - m*Subscript[Ω, H]))/b))]
+
+(* ==== cell 24 ==== *)
+HoldComplete[Eq44 = Normal[SeriesCoefficient[Series[Ricciud[[4,4]], {ϵ, 0, 1}], 1]] /. D[Derivative[2][Y][χ], χ] -> 
+      D[(2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/(1 - χ^2), χ] /. Derivative[2][Y][χ] -> (2*χ*Derivative[1][Y][χ] - (ℓ*(ℓ + 1) - m^2/(1 - χ^2))*Y[χ])/
+      (1 - χ^2); , Null, Eq44 = Factor[Eq44]; , Null, Eq44 = Denominator[Eq44]*Eq44]
+
+(* ==== cell 25 ==== *)
+HoldComplete[Eq44 = Eq44/(E^(I*m*ϕ + I*r*ω)*r^(2*I*M*ω + Subscript[ρ, H] + Subscript[ρ, Infinity] + (I*rp*(ω - m*Subscript[Ω, H]))/b))]
+
+(* ==== cell 26 ==== *)
+HoldComplete[Eq = {Eq11, Eq12, Eq13, Eq14, Eq22, Eq23, Eq24, Eq33, Eq34, Eq44}; ]
+
+(* ==== cell 27 ==== *)
+HoldComplete[DumpSave["/Users/adrianchung/Desktop/projects/Spectral_method/Kerr/Eq/Eq_2033.mx", Eq]; ]
+
+(* ==== cell 28 ==== *)
+HoldComplete[Eq]

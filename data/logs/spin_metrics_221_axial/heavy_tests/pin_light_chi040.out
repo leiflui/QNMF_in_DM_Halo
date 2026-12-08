@@ -1,0 +1,6 @@
+j=0.401, Mh=1.006, a0=100.329, Nx=200, Ny=6 pin N_z=48 N_chi=8: chi_loc 0.3937, w_ref 0.41127546-0.25988093j, rem0 1.4190e-05+6.9280e-05j; operator (6174, 3969) built in 92s
+  d = 0: smallest singular values 8.443e-10 8.706e-10 9.240e-10
+  d = 0.0001: smallest singular values 8.443e-10 8.706e-10 9.238e-10
+  d = 0.001: smallest singular values 8.443e-10 8.708e-10 9.238e-10
+  d = 0.01: smallest singular values 8.443e-10 8.732e-10 9.239e-10
+finished

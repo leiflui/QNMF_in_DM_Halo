@@ -1,0 +1,25 @@
+fluid masked where the prescribed density < 1e-06 x peak (1.396e-05)
+asymptotic factor: axis tortoise (numeric_operator.axis_peel)
+j=0.401, Mh=9.491, a0=94.698, Nx=260, Ny=8: chi=0.40114 M=10.490645 rp=11.43762 kappa=0.200640 OmH=0.070638 dM,dk=(1.0161087870444584e-16, 6.854337911930578e-17); local Kerr chi_loc=0.332085 mu=1.099059 e^Phi=0.908596 (mu e^Phi=0.998600); w_ref=0.35190636-0.07233051j
+  En (G/8pi) at r/rp = 1.02 1.1 1.5 2 5 20: 4.408e-06 1.266e-05 1.019e-05 5.871e-06 8.606e-07 1.960e-08 | P1/En: 2.239 0.449 0.092 0.050 0.022 0.013
+  (32,8) axial redshifted local Kerr (same grid): 0.3519147858-0.0723292675j  (table spline differs by 2.4e-05)
+  (32,8) axial fluid : w = 0.3522035491-0.0722473444j  w/w_Kloc - 1 = +7.4138e-04+3.8517e-04j  its=5 |f|=8.3e-07
+  (32,8) axial frozen: w = 0.3522048292-0.0722372368j  w/w_Kloc - 1 = +7.3921e-04+4.1344e-04j  its=6 |f|=4.5e-06
+  (32,8) polar redshifted local Kerr (same grid): 0.3519147858-0.0723292675j  (table spline differs by 2.4e-05)
+  (32,8) polar fluid : w = 0.3522468549-0.0721698431j  w/w_Kloc - 1 = +8.1603e-04+6.2074e-04j  its=6 |f|=9.7e-06
+  (32,8) polar frozen: w = 32.5507121276-52.1582985688j  w/w_Kloc - 1 = +1.1697e+02-1.2397e+02j  its=40 |f|=2.1e-06
+  (40,8) axial redshifted local Kerr (same grid): 0.3519147858-0.0723292675j  (table spline differs by 2.4e-05)
+  (40,8) axial fluid : w = 0.3522034133-0.0722481897j  w/w_Kloc - 1 = +7.4149e-04+3.8279e-04j  its=5 |f|=6.0e-07
+  (40,8) axial frozen: w = 0.3521761174-0.0723973608j  w/w_Kloc - 1 = +7.5066e-04-3.9211e-05j  its=8 |f|=4.2e-06
+  (40,8) polar redshifted local Kerr (same grid): 0.3519147858-0.0723292675j  (table spline differs by 2.4e-05)
+  (40,8) polar fluid : w = 0.3521687599-0.0722051057j  w/w_Kloc - 1 = +6.2287e-04+4.8084e-04j  its=6 |f|=7.1e-06
+  (40,8) polar frozen: w = 52.9270878292-24.0753860815j  w/w_Kloc - 1 = +1.5679e+02-3.5981e+01j  its=22 |f|=1.2e-06
+  (48,8) axial redshifted local Kerr (same grid): 0.3519147858-0.0723292675j  (table spline differs by 2.4e-05)
+  (48,8) axial fluid : w = 0.3522030607-0.0722464778j  w/w_Kloc - 1 = +7.3957e-04+3.8726e-04j  its=5 |f|=4.7e-07
+  (48,8) axial frozen: w = 0.3522053274-0.0723164586j  w/w_Kloc - 1 = +7.8496e-04+1.9773e-04j  its=8 |f|=3.1e-06
+  (48,8) polar redshifted local Kerr (same grid): 0.3519147858-0.0723292675j  (table spline differs by 2.4e-05)
+  (48,8) polar fluid : w = 0.3521299121-0.0723219050j  w/w_Kloc - 1 = +5.8240e-04+1.4062e-04j  its=7 |f|=5.5e-06
+  (48,8) polar frozen: w = 40.1508755924-7.0222995651j  w/w_Kloc - 1 = +1.1240e+02+3.3533e+00j  its=40 |f|=1.0e-06
+  (56,8) axial redshifted local Kerr (same grid): 0.3519147858-0.0723292675j  (table spline differs by 2.4e-05)
+  (56,8) axial fluid : w = 0.3521999962-0.0722502905j  w/w_Kloc - 1 = +7.3335e-04+3.7515e-04j  its=5 |f|=3.7e-07
+  (56,8) axial frozen: w = 0.3521557254-0.0727010073j  w/w_Kloc - 1 = +8.6521e-04-8.7851e-04j  its=9 |f|=1.9e-06

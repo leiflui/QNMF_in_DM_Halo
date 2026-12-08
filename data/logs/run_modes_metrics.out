@@ -1,0 +1,15 @@
+24 jobs pending
+10-29 15:09 ladder_undep_chi0.40__j=0.400, Mh=0.922, a0=92.001, Nx=200, Ny=6__330__1.log exit 0
+10-29 15:36 ladder_undep_chi0.40__j=0.400, Mh=0.922, a0=92.001, Nx=200, Ny=6__330__5.log exit 0
+10-29 16:27 ladder_undep_chi0.80__j=0.800, Mh=0.633, a0=62.186, Nx=200, Ny=6__330__1.log exit 0
+10-29 17:11 ladder_undep_chi0.80__j=0.800, Mh=0.633, a0=62.186, Nx=200, Ny=6__330__5.log exit 0
+8 jobs pending
+10-29 19:02 ladder_undep_chi0.40__j=0.401, Mh=0.276, a0=91.723, Nx=200, Ny=6__330__1.log exit 0
+10-29 19:29 ladder_undep_chi0.40__j=0.401, Mh=0.276, a0=91.723, Nx=200, Ny=6__330__5.log exit 0
+10-29 20:38 ladder_undep_chi0.80__j=0.800, Mh=0.185, a0=60.613, Nx=200, Ny=6__330__1.log exit 0
+10-29 20:49 ladder_undep_chi0.40__j=0.401, Mh=0.092, a0=91.655, Nx=200, Ny=6__330__1.log exit 0
+10-29 21:06 ladder_undep_chi0.80__j=0.800, Mh=0.185, a0=60.613, Nx=200, Ny=6__330__5.log exit 0
+10-29 21:27 ladder_undep_chi0.40__j=0.401, Mh=0.092, a0=91.655, Nx=200, Ny=6__330__5.log exit 0
+10-29 22:07 ladder_undep_chi0.80__j=0.800, Mh=0.061, a0=60.194, Nx=200, Ny=6__330__1.log exit 0
+10-29 22:53 ladder_undep_chi0.80__j=0.800, Mh=0.061, a0=60.194, Nx=200, Ny=6__330__5.log exit 0
+10-30 08:13 modes METRICS all done

@@ -1,0 +1,19 @@
+Rotating halos (a100 ladders, Nx = 200, axial-led (2,2,0), cap closure, Nz = 40) against the EXACT full-system expansion
+rem(chi) = rem0 + rem'(0) chi + O(chi^2), rem0 and rem'(0) from the Hartle-Thorne axial master equation on a complex
+contour (codes/metrics/ht_axial/ht_axial_cs.py, N = 80), at each background's own (Mh, a0).  17 Nov 2026.
+METRICS values from data/logs/spin_metrics/ladder_a100_chi0.{1,2}__*__5.log.
+
+exact O(chi):   Mh=1.001 a0=100.048 chi=0.1   7.671428e-05+4.890034e-05j   (rem0 7.820659e-05+5.485208e-05j, slope -1.492314e-05-5.951744e-05j)
+                Mh=1.002 a0=100.104 chi=0.2   7.521431e-05+4.294475e-05j
+                Mh=3.005 a0=100.146 chi=0.1   2.279815e-04+1.459858e-04j   (rem0 2.322157e-04+1.630242e-04j, slope -4.234177e-05-1.703840e-04j)
+                Mh=3.011 a0=100.304 chi=0.201 2.234571e-04+1.286396e-04j
+
+METRICS minus exact O(chi); an O(chi^2) remainder makes the chi=0.2 difference ~4x the chi=0.1 one:
+Mh~1 w_E=0.1  : chi=0.1 +1.05e-06+3.39e-07i (1.22%)  chi=0.2 +1.03e-07+4.55e-06i (5.25%)  Im ratio 13.43
+Mh~1 w_E=0.03 : chi=0.1 +2.33e-07+3.26e-07i (0.44%)  chi=0.2 -8.33e-08+1.98e-06i (2.29%)  Im ratio  6.09
+Mh~1 w_E=0.01 : chi=0.1 +5.57e-08+3.24e-07i (0.36%)  chi=0.2 -1.11e-07+1.43e-06i (1.65%)  Im ratio  4.41
+Mh~3 w_E=0.1  : chi=0.1 -1.43e-06+1.34e-07i (0.53%)  chi=0.2 +1.08e-06-5.60e-07i (0.47%)  Im ratio -4.17
+Mh~3 w_E=0.03 : chi=0.1 -4.15e-08+7.04e-07i (0.26%)  chi=0.2 +6.03e-07+3.02e-06i (1.19%)  Im ratio  4.29
+Mh~3 w_E=0.01 : chi=0.1 +2.18e-07+8.44e-07i (0.32%)  chi=0.2 +4.83e-07+3.69e-06i (1.44%)  Im ratio  4.37
+Verdict: at w_E = 0.01 the difference is the O(chi^2) term (Im ratio 4.4 vs 4.0-4.04; c2/|rem0| = 0.34 and 0.30 for
+the two masses), real parts within 0.2%.  At w_E = 0.1 it is not quadratic: the weight-0.1 solution is contaminated.

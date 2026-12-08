@@ -1,0 +1,19 @@
+M_h = 0.5 (solver units), a0 = 100.358: delta_LR = 7.430364e-05 (light ring at R = 1.866165), omega_ref = 0.3701286656-0.0881188074j
+/Users/leifl/PKU_Research/In Progress/DM_QNMs/QNMF_in_DM_Halo/codes/dmqnm/background.py:168: RuntimeWarning: invalid value encountered in log
+  - 2*(2*c2 + 3*rh)*np.log(2*rh/(c2 + 2*rh - c2*x))
+/Users/leifl/PKU_Research/In Progress/DM_QNMs/QNMF_in_DM_Halo/codes/dmqnm/background.py:169: RuntimeWarning: invalid value encountered in log
+  + c2*(-1 + x)*np.log(2*rh**2/((c2 + rh)*(c2 + 2*rh - c2*x))))
+  axial Nz=40 w_E=0.03: w = 0.3701454853-0.0881121055j  w/w_ref - 1 = +3.8926e-05+2.7374e-05j  k = 0.5239+0.3684j
+  axial Nz=40 w_E=0.01: w = 0.3701454853-0.0881121055j  w/w_ref - 1 = +3.8926e-05+2.7374e-05j  k = 0.5239+0.3684j
+  axial Nz=48 w_E=0.03: w = 0.3701454785-0.0881121312j  w/w_ref - 1 = +3.8924e-05+2.7304e-05j  k = 0.5239+0.3675j
+  axial Nz=48 w_E=0.01: w = 0.3701454785-0.0881121312j  w/w_ref - 1 = +3.8924e-05+2.7304e-05j  k = 0.5239+0.3675j
+  polar Nz=40 w_E=0.03: w = 0.3702522614-0.0880734592j  w/w_ref - 1 = +2.8841e-04+1.9118e-04j  k = 3.8815+2.5730j
+  polar Nz=40 w_E=0.01: w = 0.3702504252-0.0880689099j  w/w_ref - 1 = +2.8095e-04+2.0170e-04j  k = 3.7811+2.7145j
+  polar Nz=48 w_E=0.03: w = 0.3703550969-0.0881096847j  w/w_ref - 1 = +5.7340e-04+1.6116e-04j  k = 7.7169+2.1689j
+  polar Nz=48 w_E=0.01: w = 0.3703529729-0.0881019274j  w/w_ref - 1 = +5.6324e-04+1.7970e-04j  k = 7.5803+2.4185j
+M_h = 1.0 (solver units), a0 = 100.358: delta_LR = 1.482869e-04 (light ring at R = 1.866305), omega_ref = 0.3666245105-0.0872845517j
+  axial Nz=40 w_E=0.03: w = 0.3666577131-0.0872713761j  w/w_ref - 1 = +7.7608e-05+5.4414e-05j  k = 0.5234+0.3670j
+  axial Nz=40 w_E=0.01: w = 0.3666577131-0.0872713761j  w/w_ref - 1 = +7.7608e-05+5.4414e-05j  k = 0.5234+0.3670j
+  axial Nz=48 w_E=0.03: w = 0.3666577295-0.0872713621j  w/w_ref - 1 = +7.7642e-05+5.4460e-05j  k = 0.5236+0.3673j
+  axial Nz=48 w_E=0.01: w = 0.3666577295-0.0872713621j  w/w_ref - 1 = +7.7642e-05+5.4460e-05j  k = 0.5236+0.3673j
+  polar Nz=40 w_E=0.03: w = 0.3669547541-0.0873127999j  w/w_ref - 1 = +8.6981e-04+1.3003e-04j  k = 5.8657+0.8769j

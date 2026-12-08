@@ -1,0 +1,2 @@
+j=0.400, Mh=0.922, a0=92.001, Nx=200, Ny=6 | polar 221 (40,8) fluid=cap w_E=0.03: w/w_Kloc - 1 = +7.3681e-01-1.8447e+00j  |f| Einstein 5.1e-06 Euler 1.5e-07  Euler residual peaks at r/r+ = 1 1 1
+  (40,8) polar 221 fluid [cap w_E=0.03]: w = 0.2343882528-1.2097111867j  w/w_Kloc - 1 = +7.3681e-01-1.8447e+00j  its=40 |f|=6.1e-05

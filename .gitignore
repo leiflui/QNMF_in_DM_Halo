@@ -1,0 +1,25 @@
+notes/*.aux
+notes/*.log
+notes/*.out
+notes/*.toc
+notes/*.bbl
+notes/*.blg
+notes/*.synctex.gz
+notes/*.fls
+notes/*.fdb_latexmk
+notes/*Notes.bib
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# Fernandes & Cardoso's solution library (not redistributed; see README) and the large generator files
+data/Galactic Solutions/
+codes/metrics/cache/
+codes/metrics/Eq_2033.m
+codes/metrics/Kerr_Eq_2033.nb
+*.mx
+.venv/
+.venv311/
+
+# parameter estimation: sampler working files and its environment
+data/pe/bilby/
+.venvpe/

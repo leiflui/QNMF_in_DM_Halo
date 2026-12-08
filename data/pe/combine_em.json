@@ -1,0 +1,309 @@
+{
+ "A_ringdown_plus_xray": {
+  "CE_xray_i10": {
+   "xray_spin": [
+    0.2780170280362468,
+    0.39627518644866,
+    0.68141451638754
+   ],
+   "Lambda": [
+    0.8301322724427211,
+    1.4373757932077922,
+    3.077988743499327
+   ],
+   "P_Lambda_ge_1": 0.833185,
+   "significance": -0.9668280491805492,
+   "significance_is_lower_bound": false,
+   "C_if_physical": [
+    0.005338140005700175,
+    0.06324610202770159,
+    0.14963677127548974
+   ],
+   "frac_physical": 0.166815,
+   "truth": {
+    "Lambda": 0.8188633726825573,
+    "C": 0.10104
+   }
+  },
+  "CE_xray_i50": {
+   "xray_spin": [
+    0.93806804995889,
+    0.972285617960995,
+    0.99122826511338
+   ],
+   "Lambda": [
+    0.7079145271309498,
+    0.7450208452956576,
+    0.7920052716560527
+   ],
+   "P_Lambda_ge_1": 0.0,
+   "significance": 4.564787730280885,
+   "significance_is_lower_bound": true,
+   "C_if_physical": [
+    0.11841065347253558,
+    0.1462217929813599,
+    0.16818585790835863
+   ],
+   "frac_physical": 1.0,
+   "truth": {
+    "Lambda": 0.8188633726825573,
+    "C": 0.10104
+   }
+  },
+  "CE_xray_i80": {
+   "xray_spin": [
+    0.77058198530534,
+    0.87924736389575,
+    0.9454460161938
+   ],
+   "Lambda": [
+    0.7376553372854394,
+    0.8413110067608547,
+    1.040284503861835
+   ],
+   "P_Lambda_ge_1": 0.084415,
+   "significance": 1.375972976031984,
+   "significance_is_lower_bound": false,
+   "C_if_physical": [
+    0.01753752944100321,
+    0.09461935620638094,
+    0.15160947329957797
+   ],
+   "frac_physical": 0.915585,
+   "truth": {
+    "Lambda": 0.8188633726825573,
+    "C": 0.10104
+   }
+  },
+  "CE_clean_sigma0.01": {
+   "Lambda": [
+    0.7854253134468855,
+    0.8192167554127519,
+    0.8514734300668032
+   ],
+   "P_Lambda_ge_1": 0.0,
+   "significance": 4.564787730280885,
+   "significance_is_lower_bound": true,
+   "C_if_physical": [
+    0.08321011197378152,
+    0.10230356374891639,
+    0.12230547884113131
+   ],
+   "frac_physical": 1.0,
+   "truth": {
+    "Lambda": 0.8188633726825573,
+    "C": 0.10104
+   }
+  },
+  "CE_clean_sigma0.03": {
+   "Lambda": [
+    0.76639815148745,
+    0.81900228304558,
+    0.8761830844428108
+   ],
+   "P_Lambda_ge_1": 0.0,
+   "significance": 4.564787730280885,
+   "significance_is_lower_bound": true,
+   "C_if_physical": [
+    0.06858391137286816,
+    0.10243051477048362,
+    0.13356808427664024
+   ],
+   "frac_physical": 1.0,
+   "truth": {
+    "Lambda": 0.8188633726825573,
+    "C": 0.10104
+   }
+  },
+  "CE_clean_sigma0.1": {
+   "Lambda": [
+    0.7286508509517128,
+    0.8315785632771352,
+    1.019985262125576
+   ],
+   "P_Lambda_ge_1": 0.0665225,
+   "significance": 1.5022018004421793,
+   "significance_is_lower_bound": false,
+   "C_if_physical": [
+    0.019705500994525102,
+    0.09931725714292142,
+    0.15661013515130812
+   ],
+   "frac_physical": 0.9334775,
+   "truth": {
+    "Lambda": 0.8188633726825573,
+    "C": 0.10104
+   }
+  },
+  "LISA_xray_i10": {
+   "xray_spin": [
+    0.2780170280362468,
+    0.39627518644866,
+    0.68141451638754
+   ],
+   "Lambda": [
+    0.8329745778765594,
+    1.4420731435975391,
+    3.0703705229253098
+   ],
+   "P_Lambda_ge_1": 0.836105,
+   "significance": -0.9785750340837402,
+   "significance_is_lower_bound": false,
+   "C_if_physical": [
+    0.005294515056216063,
+    0.0625957045775969,
+    0.14749961182584065
+   ],
+   "frac_physical": 0.163895,
+   "truth": {
+    "Lambda": 0.8188633726825573,
+    "C": 0.10104
+   }
+  },
+  "LISA_xray_i50": {
+   "xray_spin": [
+    0.93806804995889,
+    0.972285617960995,
+    0.99122826511338
+   ],
+   "Lambda": [
+    0.7221625409262554,
+    0.7457735144167599,
+    0.7863896353245401
+   ],
+   "P_Lambda_ge_1": 0.0,
+   "significance": 4.564787730280885,
+   "significance_is_lower_bound": true,
+   "C_if_physical": [
+    0.12173467501636717,
+    0.14577627118717223,
+    0.15975213784236433
+   ],
+   "frac_physical": 1.0,
+   "truth": {
+    "Lambda": 0.8188633726825573,
+    "C": 0.10104
+   }
+  },
+  "LISA_xray_i80": {
+   "xray_spin": [
+    0.77058198530534,
+    0.87924736389575,
+    0.9454460161938
+   ],
+   "Lambda": [
+    0.7429241032109057,
+    0.8436627910200649,
+    1.0417426690087954
+   ],
+   "P_Lambda_ge_1": 0.08545,
+   "significance": 1.3693176601716606,
+   "significance_is_lower_bound": false,
+   "C_if_physical": [
+    0.01721621330685084,
+    0.09328295221970974,
+    0.14838870384786712
+   ],
+   "frac_physical": 0.91455,
+   "truth": {
+    "Lambda": 0.8188633726825573,
+    "C": 0.10104
+   }
+  },
+  "LISA_clean_sigma0.01": {
+   "Lambda": [
+    0.8057085011292587,
+    0.8211293843615761,
+    0.8372175289530478
+   ],
+   "P_Lambda_ge_1": 0.0,
+   "significance": 4.564787730280885,
+   "significance_is_lower_bound": true,
+   "C_if_physical": [
+    0.09164850072109748,
+    0.10117143562381475,
+    0.11029940350903683
+   ],
+   "frac_physical": 1.0,
+   "truth": {
+    "Lambda": 0.8188633726825573,
+    "C": 0.10104
+   }
+  },
+  "LISA_clean_sigma0.03": {
+   "Lambda": [
+    0.7769291220203884,
+    0.8211464835730073,
+    0.870432022289899
+   ],
+   "P_Lambda_ge_1": 0.0,
+   "significance": 4.564787730280885,
+   "significance_is_lower_bound": true,
+   "C_if_physical": [
+    0.07198809450860974,
+    0.10116131421569209,
+    0.12733456578248345
+   ],
+   "frac_physical": 1.0,
+   "truth": {
+    "Lambda": 0.8188633726825573,
+    "C": 0.10104
+   }
+  },
+  "LISA_clean_sigma0.1": {
+   "Lambda": [
+    0.7335874532279418,
+    0.8338491394037725,
+    1.0199718998818466
+   ],
+   "P_Lambda_ge_1": 0.0665575,
+   "significance": 1.5019307274518858,
+   "significance_is_lower_bound": false,
+   "C_if_physical": [
+    0.019408238592028452,
+    0.09790566396658393,
+    0.1535568640330726
+   ],
+   "frac_physical": 0.9334425,
+   "truth": {
+    "Lambda": 0.8188633726825573,
+    "C": 0.10104
+   }
+  }
+ },
+ "B_sgra_plunge": {
+  "SGRA_BH10": {
+   "M_rd_over_MBH": [
+    0.9998879462200615,
+    0.9999980805720252,
+    1.0001075755242181
+   ],
+   "Lambda": [
+    0.9950749429033086,
+    1.0000019635363038,
+    1.0049300320700127
+   ],
+   "one_minus_Lambda_95": 0.0058778995125128835,
+   "C_95": 0.0028759658542261628,
+   "M_dyn_rel_error": 0.003,
+   "eps_95": 0.0006991085054541782
+  },
+  "SGRA_IMBH": {
+   "M_rd_over_MBH": [
+    0.9999988987352714,
+    1.0000000015819122,
+    1.0000011285374324
+   ],
+   "Lambda": [
+    0.9950639014354518,
+    1.000006389582417,
+    1.0049211698681249
+   ],
+   "one_minus_Lambda_95": 0.005871143584542375,
+   "C_95": 0.002872653812758055,
+   "M_dyn_rel_error": 0.003,
+   "eps_95": 7.002117271544874e-06
+  }
+ },
+ "notes": "Combine ringdown posteriors with electromagnetic information on the hole (30 Oct 2026): what an independent spin or mass\nadds to the ringdown's precise but local hole.\nThe ringdown measures the local, redshifted Kerr hole.  With Lambda = e^{2 Phi} the square of the redshift factor of the\nhalo's potential at the hole, M_rd = M_BH/Lambda and chi_loc = chi_BH Lambda (to 1e-3 along our ladders), and Lambda ~ 1 - 2C\nfor Fernandes' profile (data/tables/local_hole_track_chi08.csv gives the exact relation, used to convert Lambda to C).\n(A) Ringdown + X-ray reflection, for the Fig. 1(b) halo (true chi_BH = 0.872, C = 0.101; the ringdown sees chi_loc = 0.714).\n    The X-ray spin posteriors of the masquerade paper at inclinations 10, 50 and 80 degrees (data/tables/joint_rd_xray.csv,\n    split normal through the 16/50/84 percentiles, restricted to\n    0 < chi < 0.998 by rejection) are taken naively as measurements of the true spin chi_BH, and\n    Lambda = chi_loc/chi_X is formed with chi_loc from the ringdown posterior (XR_{CE,LISA}_kerr).  For comparison, an\n    idealised probe that measures chi_BH without bias, with sigma = 0.01, 0.03 and 0.1.\n(B) Sgr A* plunges (SGRA_{BH10,IMBH}_{kerr,halo}; nothing at the light ring, so the truth is Lambda = 1, eps = 0).  The ringdown\n    mass is compared with a dynamical mass from stellar orbits, Gaussian with a relative error of 0.3% (GRAVITY-like; the\n    mass from S2's orbit is known to about this level), Lambda = M_dyn/M_rd, and the 95% upper limits on 1 - Lambda, on C\n    (with the physical prior Lambda <= 1) and on eps (from the halo fits).\nMonte Carlo with flat priors on the two spins (A) or masses (B).  Writes data/pe/combine_em.json and prints a summary.\nusage: python codes/pe/combine_em.py [--data DIR]"
+}

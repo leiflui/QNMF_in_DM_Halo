@@ -1,0 +1,13 @@
+exact 1D N=80: w = 0.340462967094-0.080867229092j  remainder = +7.46176589e-04+5.25481898e-04j
+exact 1D N=100: w = 0.340462967259-0.080867229067j  remainder = +7.46177033e-04+5.25482078e-04j
+axial-led, closure cap 1/3; Mh = 10.0, a0 = 100.358: w_ref 2D = 0.309665707268-0.073724019124j, 1D = 0.340166586310-0.080985550953j
+Nz=40 w_E=1      : remainder +7.462276e-04+5.254841e-04j  minus exact +5.06e-08+1.99e-09j  |E rows| 1.1e-10  |C rows| 2.4e-11 (max at r/r+ = 1.087, max beyond 1.2 r+ 3.9e-12)
+Nz=40 w_E=0.1    : remainder +7.462417e-04+5.254856e-04j  minus exact +6.47e-08+3.51e-09j  |E rows| 7.9e-11  |C rows| 3.8e-10 (max at r/r+ = 1.114, max beyond 1.2 r+ 6.7e-11)
+Nz=40 w_E=0.01   : remainder +7.462560e-04+5.254840e-04j  minus exact +7.89e-08+1.90e-09j  |E rows| 4.1e-11  |C rows| 2.8e-09 (max at r/r+ = 1.030, max beyond 1.2 r+ 1.6e-10)
+Nz=40 w_E=0.001  : remainder +7.462641e-04+5.254845e-04j  minus exact +8.71e-08+2.46e-09j  |E rows| 1.8e-11  |C rows| 1.3e-08 (max at r/r+ = 1.009, max beyond 1.2 r+ 2.5e-10)
+Nz=40 Einstein only: remainder +7.462784e-04+5.254929e-04j  minus exact +1.01e-07+1.08e-08j  |E rows| 1.1e-13
+Nz=48 w_E=1      : remainder +7.461409e-04+5.254368e-04j  minus exact -3.61e-08-4.53e-08j  |E rows| 6.3e-11  |C rows| 1.5e-11 (max at r/r+ = 1.078, max beyond 1.2 r+ 2.0e-12)
+Nz=48 w_E=0.1    : remainder +7.461278e-04+5.254353e-04j  minus exact -4.92e-08-4.68e-08j  |E rows| 4.4e-11  |C rows| 2.1e-10 (max at r/r+ = 1.099, max beyond 1.2 r+ 3.1e-11)
+Nz=48 w_E=0.01   : remainder +7.461153e-04+5.254381e-04j  minus exact -6.17e-08-4.39e-08j  |E rows| 2.4e-11  |C rows| 1.5e-09 (max at r/r+ = 1.021, max beyond 1.2 r+ 6.8e-11)
+Nz=48 w_E=0.001  : remainder +7.461063e-04+5.254438e-04j  minus exact -7.07e-08-3.83e-08j  |E rows| 1.2e-11  |C rows| 7.9e-09 (max at r/r+ = 1.006, max beyond 1.2 r+ 1.2e-10)
+Nz=48 Einstein only: remainder +7.460817e-04+5.254441e-04j  minus exact -9.53e-08-3.80e-08j  |E rows| 1.1e-13

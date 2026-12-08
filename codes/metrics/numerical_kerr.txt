@@ -1,0 +1,24 @@
+j=0.000, Mh=-0.000, a0=100.000, Nx=40, Ny=6 Nz=12 Nchi= 4 polar  |w_num - Leaver| = 2.49e-07   |w_analytic - Leaver| = 2.49e-07   |w_num - w_analytic| = 0.00e+00
+j=0.000, Mh=-0.000, a0=100.000, Nx=40, Ny=6 Nz=12 Nchi= 4 axial  |w_num - Leaver| = 4.55e-07   |w_analytic - Leaver| = 4.55e-07   |w_num - w_analytic| = 0.00e+00
+j=0.000, Mh=-0.000, a0=100.000, Nx=40, Ny=6 Nz=16 Nchi= 6 polar  |w_num - Leaver| = 2.13e-08   |w_analytic - Leaver| = 2.13e-08   |w_num - w_analytic| = 0.00e+00
+j=0.000, Mh=-0.000, a0=100.000, Nx=40, Ny=6 Nz=16 Nchi= 6 axial  |w_num - Leaver| = 2.05e-08   |w_analytic - Leaver| = 2.05e-08   |w_num - w_analytic| = 0.00e+00
+j=0.000, Mh=-0.000, a0=100.000, Nx=40, Ny=6 Nz=20 Nchi= 8 polar  |w_num - Leaver| = 1.75e-09   |w_analytic - Leaver| = 1.75e-09   |w_num - w_analytic| = 0.00e+00
+j=0.000, Mh=-0.000, a0=100.000, Nx=40, Ny=6 Nz=20 Nchi= 8 axial  |w_num - Leaver| = 1.48e-09   |w_analytic - Leaver| = 1.48e-09   |w_num - w_analytic| = 0.00e+00
+Kerr j=0.600, Mh=0.000, a0=80.000, Nx=100, Ny=6 Nz=12 Nchi= 4 polar  |w_num - Leaver| = 5.45e-08   |w_analytic - Leaver| = 5.45e-08   |w_num - w_analytic| = 2.50e-13
+Kerr j=0.600, Mh=0.000, a0=80.000, Nx=100, Ny=6 Nz=12 Nchi= 4 axial  |w_num - Leaver| = 1.86e-07   |w_analytic - Leaver| = 1.86e-07   |w_num - w_analytic| = 1.41e-13
+Kerr j=0.600, Mh=0.000, a0=80.000, Nx=100, Ny=6 Nz=16 Nchi= 6 polar  |w_num - Leaver| = 7.10e-09   |w_analytic - Leaver| = 7.09e-09   |w_num - w_analytic| = 4.26e-13
+Kerr j=0.600, Mh=0.000, a0=80.000, Nx=100, Ny=6 Nz=16 Nchi= 6 axial  |w_num - Leaver| = 5.81e-09   |w_analytic - Leaver| = 5.81e-09   |w_num - w_analytic| = 1.99e-13
+Kerr j=0.600, Mh=0.000, a0=80.000, Nx=100, Ny=6 Nz=20 Nchi= 8 polar  |w_num - Leaver| = 2.49e-10   |w_analytic - Leaver| = 2.50e-10   |w_num - w_analytic| = 1.50e-12
+Kerr j=0.600, Mh=0.000, a0=80.000, Nx=100, Ny=6 Nz=20 Nchi= 8 axial  |w_num - Leaver| = 1.59e-10   |w_analytic - Leaver| = 1.59e-10   |w_num - w_analytic| = 8.63e-13
+Kerr 2 j=0.600, Mh=0.000, a0=80.000, Nx=40, Ny=6 Nz=12 Nchi= 4 polar  |w_num - Leaver| = 5.45e-08   |w_analytic - Leaver| = 5.45e-08   |w_num - w_analytic| = 1.92e-13
+Kerr 2 j=0.600, Mh=0.000, a0=80.000, Nx=40, Ny=6 Nz=12 Nchi= 4 axial  |w_num - Leaver| = 1.86e-07   |w_analytic - Leaver| = 1.86e-07   |w_num - w_analytic| = 2.95e-13
+Kerr 2 j=0.600, Mh=0.000, a0=80.000, Nx=40, Ny=6 Nz=16 Nchi= 6 polar  |w_num - Leaver| = 7.10e-09   |w_analytic - Leaver| = 7.09e-09   |w_num - w_analytic| = 2.98e-13
+Kerr 2 j=0.600, Mh=0.000, a0=80.000, Nx=40, Ny=6 Nz=16 Nchi= 6 axial  |w_num - Leaver| = 5.81e-09   |w_analytic - Leaver| = 5.81e-09   |w_num - w_analytic| = 6.07e-13
+Kerr 2 j=0.600, Mh=0.000, a0=80.000, Nx=40, Ny=6 Nz=20 Nchi= 8 polar  |w_num - Leaver| = 2.50e-10   |w_analytic - Leaver| = 2.50e-10   |w_num - w_analytic| = 3.17e-13
+Kerr 2 j=0.600, Mh=0.000, a0=80.000, Nx=40, Ny=6 Nz=20 Nchi= 8 axial  |w_num - Leaver| = 1.58e-10   |w_analytic - Leaver| = 1.59e-10   |w_num - w_analytic| = 2.14e-13
+j=0.800, Mh=0.000, a0=60.000, Nx=100, Ny=6 Nz=12 Nchi= 4 polar  |w_num - Leaver| = 1.33e-06   |w_analytic - Leaver| = 1.33e-06   |w_num - w_analytic| = 3.01e-12
+j=0.800, Mh=0.000, a0=60.000, Nx=100, Ny=6 Nz=12 Nchi= 4 axial  |w_num - Leaver| = 2.78e-06   |w_analytic - Leaver| = 2.78e-06   |w_num - w_analytic| = 6.16e-13
+j=0.800, Mh=0.000, a0=60.000, Nx=100, Ny=6 Nz=16 Nchi= 6 polar  |w_num - Leaver| = 1.82e-08   |w_analytic - Leaver| = 1.82e-08   |w_num - w_analytic| = 1.87e-12
+j=0.800, Mh=0.000, a0=60.000, Nx=100, Ny=6 Nz=16 Nchi= 6 axial  |w_num - Leaver| = 2.00e-08   |w_analytic - Leaver| = 2.00e-08   |w_num - w_analytic| = 5.02e-13
+j=0.800, Mh=0.000, a0=60.000, Nx=100, Ny=6 Nz=20 Nchi= 8 polar  |w_num - Leaver| = 9.04e-10   |w_analytic - Leaver| = 9.02e-10   |w_num - w_analytic| = 1.58e-12
+j=0.800, Mh=0.000, a0=60.000, Nx=100, Ny=6 Nz=20 Nchi= 8 axial  |w_num - Leaver| = 3.09e-10   |w_analytic - Leaver| = 3.10e-10   |w_num - w_analytic| = 1.67e-12

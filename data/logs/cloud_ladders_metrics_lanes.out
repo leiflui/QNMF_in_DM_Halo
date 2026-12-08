@@ -1,0 +1,74 @@
+11-02 00:23 start ladder_a100_chi0.9__j=0.895, Mh=3.778, a0=124.487, Nx=200, Ny=6__5.log
+11-02 00:23 start ladder_a100_chi0.1__j=0.100, Mh=0.100, a0=100.005, Nx=200, Ny=6__5.log
+11-02 00:50 ladder_a100_chi0.1__j=0.100, Mh=0.100, a0=100.005, Nx=200, Ny=6__5.log exit 0
+11-02 00:50 start ladder_a100_chi0.1__j=0.100, Mh=0.100, a0=100.005, Nx=200, Ny=6__1.log
+11-02 01:13 ladder_a100_chi0.1__j=0.100, Mh=0.100, a0=100.005, Nx=200, Ny=6__1.log exit 0
+11-02 01:13 start ladder_a100_chi0.1__j=0.100, Mh=1.001, a0=100.048, Nx=200, Ny=6__5.log
+11-02 01:24 ladder_a100_chi0.1__j=0.100, Mh=1.001, a0=100.048, Nx=200, Ny=6__5.log exit 0
+11-02 01:24 start ladder_a100_chi0.1__j=0.100, Mh=1.001, a0=100.048, Nx=200, Ny=6__1.log
+11-02 01:35 ladder_a100_chi0.1__j=0.100, Mh=1.001, a0=100.048, Nx=200, Ny=6__1.log exit 0
+11-02 01:35 start ladder_a100_chi0.1__j=0.100, Mh=3.005, a0=100.146, Nx=200, Ny=6__5.log
+11-02 02:05 ladder_a100_chi0.1__j=0.100, Mh=3.005, a0=100.146, Nx=200, Ny=6__5.log exit 0
+11-02 02:05 start ladder_a100_chi0.1__j=0.100, Mh=3.005, a0=100.146, Nx=200, Ny=6__1.log
+11-02 02:06 ladder_a100_chi0.9__j=0.895, Mh=3.778, a0=124.487, Nx=200, Ny=6__5.log exit 0
+11-02 02:06 start ladder_a100_chi0.9__j=0.895, Mh=3.778, a0=124.487, Nx=200, Ny=6__1.log
+11-02 02:35 ladder_a100_chi0.1__j=0.100, Mh=3.005, a0=100.146, Nx=200, Ny=6__1.log exit 0
+11-02 02:35 start ladder_a100_chi0.1__j=0.101, Mh=10.054, a0=100.512, Nx=200, Ny=6__5.log
+11-02 02:49 ladder_a100_chi0.1__j=0.101, Mh=10.054, a0=100.512, Nx=200, Ny=6__5.log exit 0
+11-02 02:49 start ladder_a100_chi0.1__j=0.101, Mh=10.054, a0=100.512, Nx=200, Ny=6__1.log
+11-02 03:04 ladder_a100_chi0.1__j=0.101, Mh=10.054, a0=100.512, Nx=200, Ny=6__1.log exit 0
+11-02 03:04 start ladder_a100_chi0.2__j=0.200, Mh=0.100, a0=100.010, Nx=200, Ny=6__5.log
+11-02 03:15 ladder_a100_chi0.2__j=0.200, Mh=0.100, a0=100.010, Nx=200, Ny=6__5.log exit 0
+11-02 03:15 start ladder_a100_chi0.2__j=0.200, Mh=0.100, a0=100.010, Nx=200, Ny=6__1.log
+11-02 03:25 ladder_a100_chi0.2__j=0.200, Mh=0.100, a0=100.010, Nx=200, Ny=6__1.log exit 0
+11-02 03:25 start ladder_a100_chi0.2__j=0.200, Mh=1.002, a0=100.104, Nx=200, Ny=6__5.log
+11-02 03:37 ladder_a100_chi0.2__j=0.200, Mh=1.002, a0=100.104, Nx=200, Ny=6__5.log exit 0
+11-02 03:37 start ladder_a100_chi0.2__j=0.200, Mh=1.002, a0=100.104, Nx=200, Ny=6__1.log
+11-02 03:49 ladder_a100_chi0.2__j=0.200, Mh=1.002, a0=100.104, Nx=200, Ny=6__1.log exit 0
+11-02 03:49 start ladder_a100_chi0.2__j=0.201, Mh=3.011, a0=100.304, Nx=200, Ny=6__5.log
+11-02 04:00 ladder_a100_chi0.2__j=0.201, Mh=3.011, a0=100.304, Nx=200, Ny=6__5.log exit 0
+11-02 04:00 start ladder_a100_chi0.2__j=0.201, Mh=3.011, a0=100.304, Nx=200, Ny=6__1.log
+11-02 04:11 ladder_a100_chi0.2__j=0.201, Mh=3.011, a0=100.304, Nx=200, Ny=6__1.log exit 0
+11-02 04:11 start ladder_a100_chi0.2__j=0.203, Mh=10.104, a0=100.969, Nx=200, Ny=6__5.log
+11-02 04:25 ladder_a100_chi0.2__j=0.203, Mh=10.104, a0=100.969, Nx=200, Ny=6__5.log exit 0
+11-02 04:25 start ladder_a100_chi0.2__j=0.203, Mh=10.104, a0=100.969, Nx=200, Ny=6__1.log
+11-02 04:34 ladder_a100_chi0.9__j=0.895, Mh=3.778, a0=124.487, Nx=200, Ny=6__1.log exit 0
+11-02 04:38 ladder_a100_chi0.2__j=0.203, Mh=10.104, a0=100.969, Nx=200, Ny=6__1.log exit 0
+11-02 04:38 lane A done; lane B stops here
+11-02 04:38 lanes done
+11-02 11:11 [manual] stopped run_metrics_cloud.sh / run_spin_metrics.py: METRICS on the under-resolved ladder_a300_chi0.8 backgrounds skipped (see PR); two running a300 jobs left to finish
+11-02 11:12 16 jobs to run (skipping ladder_a300_chi0.8__*), waiting on pids [3198, 6221]
+11-02 11:30 [manual] stopped pids 3198 6221 (ladder_a300_chi0.8 j=0.809 Mh=3.062 and j=0.796 Mh=9.963, lead 1: polar solve diverged / no result after 63 min); logs left incomplete
+11-02 11:30 start ladder_a100_chi0.1__j=0.100, Mh=1.001, a0=100.048, Nx=200, Ny=6__ratio.log
+11-02 11:30 start ladder_a100_chi0.1__j=0.100, Mh=3.005, a0=100.146, Nx=200, Ny=6__ratio.log
+11-02 11:43 ladder_a100_chi0.1__j=0.100, Mh=1.001, a0=100.048, Nx=200, Ny=6__ratio.log exit 0
+11-02 11:43 ladder_a100_chi0.1__j=0.100, Mh=3.005, a0=100.146, Nx=200, Ny=6__ratio.log exit 0
+11-02 11:43 start ladder_a100_chi0.1__j=0.101, Mh=10.054, a0=100.512, Nx=200, Ny=6__ratio.log
+11-02 11:43 start ladder_a100_chi0.2__j=0.200, Mh=1.002, a0=100.104, Nx=200, Ny=6__ratio.log
+11-02 11:56 ladder_a100_chi0.1__j=0.101, Mh=10.054, a0=100.512, Nx=200, Ny=6__ratio.log exit 0
+11-02 11:56 ladder_a100_chi0.2__j=0.200, Mh=1.002, a0=100.104, Nx=200, Ny=6__ratio.log exit 0
+11-02 11:56 start ladder_a100_chi0.2__j=0.201, Mh=3.011, a0=100.304, Nx=200, Ny=6__ratio.log
+11-02 11:56 start ladder_a100_chi0.2__j=0.203, Mh=10.104, a0=100.969, Nx=200, Ny=6__ratio.log
+11-02 12:09 ladder_a100_chi0.2__j=0.201, Mh=3.011, a0=100.304, Nx=200, Ny=6__ratio.log exit 0
+11-02 12:09 ladder_a100_chi0.2__j=0.203, Mh=10.104, a0=100.969, Nx=200, Ny=6__ratio.log exit 0
+11-02 12:09 start ladder_a100_chi0.4__j=0.401, Mh=1.006, a0=100.329, Nx=200, Ny=6__ratio.log
+11-02 12:09 start ladder_a100_chi0.4__j=0.405, Mh=3.035, a0=100.925, Nx=200, Ny=6__ratio.log
+11-02 12:22 ladder_a100_chi0.4__j=0.401, Mh=1.006, a0=100.329, Nx=200, Ny=6__ratio.log exit 0
+11-02 12:22 ladder_a100_chi0.4__j=0.405, Mh=3.035, a0=100.925, Nx=200, Ny=6__ratio.log exit 0
+11-02 12:22 start ladder_a100_chi0.4__j=0.403, Mh=10.345, a0=103.242, Nx=200, Ny=6__ratio.log
+11-02 12:22 start ladder_a100_chi0.6__j=0.605, Mh=1.013, a0=100.708, Nx=200, Ny=6__ratio.log
+11-02 12:37 ladder_a100_chi0.4__j=0.403, Mh=10.345, a0=103.242, Nx=200, Ny=6__ratio.log exit 0
+11-02 12:37 start ladder_a100_chi0.6__j=0.606, Mh=3.097, a0=102.669, Nx=200, Ny=6__ratio.log
+11-02 12:44 ladder_a100_chi0.6__j=0.605, Mh=1.013, a0=100.708, Nx=200, Ny=6__ratio.log exit 0
+11-02 12:44 start ladder_a100_chi0.6__j=0.599, Mh=10.957, a0=109.115, Nx=200, Ny=6__ratio.log
+11-02 13:01 ladder_a100_chi0.6__j=0.606, Mh=3.097, a0=102.669, Nx=200, Ny=6__ratio.log exit 0
+11-02 13:01 start ladder_a100_chi0.7__j=0.697, Mh=11.579, a0=115.156, Nx=200, Ny=6__ratio.log
+11-02 13:15 ladder_a100_chi0.6__j=0.599, Mh=10.957, a0=109.115, Nx=200, Ny=6__ratio.log exit 0
+11-02 13:15 start ladder_a100_chi0.8__j=0.801, Mh=12.696, a0=126.091, Nx=200, Ny=6__ratio.log
+11-02 13:28 ladder_a100_chi0.7__j=0.697, Mh=11.579, a0=115.156, Nx=200, Ny=6__ratio.log exit 0
+11-02 13:28 start ladder_a100_chi0.9__j=0.895, Mh=3.778, a0=124.487, Nx=200, Ny=6__ratio.log
+11-02 13:43 ladder_a100_chi0.8__j=0.801, Mh=12.696, a0=126.091, Nx=200, Ny=6__ratio.log exit 0
+11-02 13:43 start ladder_a100_chi0.9__j=0.910, Mh=15.498, a0=153.811, Nx=200, Ny=6__ratio.log
+11-02 14:42 ladder_a100_chi0.9__j=0.910, Mh=15.498, a0=153.811, Nx=200, Ny=6__ratio.log exit 0
+11-02 14:47 ladder_a100_chi0.9__j=0.895, Mh=3.778, a0=124.487, Nx=200, Ny=6__ratio.log exit 0
+11-02 14:47 remaining METRICS done

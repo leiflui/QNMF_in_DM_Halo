@@ -1,0 +1,68 @@
+{
+ "case": "SGRA_BH10_kerr",
+ "source": {
+  "detector": "LISA",
+  "Mz": 4300000.0,
+  "rho": 24000.0
+ },
+ "halo": {
+  "label": "Sgr A*, no matter at the light ring",
+  "chi_BH": 0.6,
+  "chi_loc": 0.6,
+  "M_rd": 1.0,
+  "eps": 0.0,
+  "M_halo": 0.0,
+  "a0": null,
+  "g_chi": 0.6
+ },
+ "A330_over_A220": 0.2,
+ "prior": {
+  "M": [
+   0.99,
+   1.01
+  ],
+  "chi": [
+   0.55,
+   0.65
+  ],
+  "eps_max": 0.005
+ },
+ "eps_prior_max": 0.005,
+ "injection": {
+  "M_over_MBH": 1.0,
+  "chi": 0.6,
+  "eps": 0.0
+ },
+ "true_hole": {
+  "M_over_MBH": 1.0,
+  "chi": 0.6
+ },
+ "posterior": {
+  "M_over_MBH": [
+   0.9998876248666417,
+   0.9999981333140018,
+   1.0001073834286267
+  ],
+  "chi": [
+   0.5998309356437417,
+   0.5999975979025063,
+   0.6001632608075796
+  ],
+  "eps": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "eps_upper_95": 0.0,
+ "log_evidence": -52.83112920158069,
+ "log_evidence_err": 0.2732078813439692,
+ "n_samples": 4299,
+ "fisher_sigma": {
+  "M_over_MBH": 0.000397042250160944,
+  "chi": 0.0010157913904501315,
+  "eps": 0.00035471158351244167
+ },
+ "runtime_s": 1670.9,
+ "test": false
+}
