@@ -98,7 +98,7 @@ If you use this code or data, please cite [arXiv:2612.10179](https://arxiv.org/a
 ```bibtex
 @article{Lui_Chung_2026,
   author        = {Lui, Leif and Chung, Adrian Ka-Wai},
-  title         = {{Environmental \'Etudes: Quasinormal modes of rotating black holes in astrophysical dark-matter halos}},
+  title         = {{Quasinormal modes of rotating black holes in astrophysical dark-matter halos}},
   eprint        = {2612.10179},
   archivePrefix = {arXiv},
   year          = {2026}
